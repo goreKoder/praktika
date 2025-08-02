@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>3D Points with Timestamps</title>
+    <style> body { margin: 0; } canvas { display: block; } </style>
+    <style>
+        body {
+            /* font-family: Arial, sans-serif; */
+            /* margin: 20px; */
+        }
+        .chart-container {
+            width: 80%;
+            height: 500px;
+            border: 1px solid #ddd;
+            position: relative;
+            overflow: hidden;
+            cursor: move;
+        }
+        canvas {
+            display: block;
+            /* position: absolute; */
+        }
+    </style>
+    <script src="https://cdn.jsdelivr.net/npm/three@0.132.2/build/three.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/three@0.132.2/examples/js/controls/OrbitControls.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <input type="file" id="fileInput">
+<button id="request">Обработать файл</button>
+
+<div class="chart-contaner" id="chartContaner">
+  <canvas id="myChart"></canvas>
+</div>
+
+<div id="output"></div>
+    <div>
+        <button id="play">Play</button>
+        <button id="pause">Pause</button>
+        <input type="range" id="timeSlider" min="0" max="100" value="0">
+        <span id="timeDisplay">0ms</span>
+    </div>
+    <script type="module">
+      const timeStep = 1000;
+      const ollTme = 100 / (timeStep/1000)//  все временные точки за 100 секунд
+
+      // Данные для графика (можно загружать из внешнего файла или API)
+      let dataFalseCollision = []
+      let dataCollision = []
+      for(let i = 0; i<=ollTme;i++){
+        dataFalseCollision.push(0)
+        dataCollision.push(0)
+      }
+      let labels = []
+      for(let i = 0; i<=ollTme; i+= timeStep/1000){
+        labels.push(i)
+      }
+const initialData = {
+    labels: labels,
+    datasets: [{
+        label: 'коллизии',
+        data: dataCollision,
+        backgroundColor: 'rgba(75, 192, 192, 0.2)',
+        borderColor: 'rgba(75, 192, 192, 1)',
+        borderWidth: 1
+    },
+      {
+            label: 'ложные коллизии',
+            data: dataFalseCollision,
+            backgroundColor: 'rgba(255, 99, 132, 0.2)',
+            borderColor: 'rgba(255, 99, 132, 1)',
+            borderWidth: 2,
+            tension: 0.1
+        }
+  ]
+};
+
+// Создаём график
+const ctx = document.getElementById('myChart').getContext('2d');
+const myChart = new Chart(ctx, {
+    type: 'line', // тип графика (линейный)
+    data: initialData,
+    options: {
+        responsive: true,
+        maintainAspectRatio: false,
+        scales: {
+            y: {
+                beginAtZero: true
+            }
+        }
+    }
+});
+
+
+        let pointsData = {
+      "drone1": [
+        { "time": 0, "x": 108, "y": 443, "z": 227 },
+        { "time": 1, "x": 118, "y": 424, "z": 227 },
+        { "time": 2, "x": 129, "y": 405, "z": 228 },
+        { "time": 3, "x": 140, "y": 387, "z": 228 },
+        { "time": 4, "x": 151, "y": 368, "z": 229 },
+        { "time": 5, "x": 162, "y": 349, "z": 230 }
+      ]
+    };
+    function request(event){
+            const file = event.target.files[0];
+            if (!file) return;
+            fetch('http://localhost:3501/start', {
+            method: 'POST',
+            // headers: { 'Content-Type': 'application/json' },
+            body: file,
+            })
+            // .then(response => response.json())
+            // .then()
+            .then(response => {
+    if (!response.ok) {
+      throw new Error('Ошибка HTTP: ' + response.status);
+    }
+    return response.text(); // Получаем сырой текст
+  })
+  .then(textData => {
+    try {
+      dataCollision = []
+      dataFalseCollision = []
+      for(let i = 0; i<=ollTme;i++){
+        dataFalseCollision.push(0)
+        dataCollision.push(0)
+      }
+        pointsData = JSON.parse(textData).timeArray
+        const CollisionArray = JSON.parse(textData).CollisionArray
+        const falseCollisionArray = JSON.parse(textData).falseCollisionArray
+
+        for( const CollisionName of CollisionArray){
+          const arrID = CollisionName[0]*1000/timeStep
+          pointsData[CollisionName[2]][arrID]["Collision"]="Collision"
+          pointsData[CollisionName[3]][arrID]["Collision"]="Collision"
+
+          dataCollision[arrID]++
+        }
+        for( const falseCollisionName of falseCollisionArray){
+          const arrID = falseCollisionName[0]*1000/timeStep
+          pointsData[falseCollisionName[2]][arrID]["Collision"]="falseCollision"
+          pointsData[falseCollisionName[3]][arrID]["Collision"]="falseCollision"
+
+          dataFalseCollision[arrID]++
+        }
+    //   jsonObject = JSON.parse(textData); // Преобразуем текст в объект
+      console.log('Данные успешно преобразованы:', pointsData);
+      myChart.data.datasets[0].data = dataCollision; // Первая линия
+      myChart.data.datasets[1].data = dataFalseCollision; // Вторая линия
+      myChart.update();
+      
+    } catch (e) {
+      console.error('Ошибка парсинга JSON:', e);
+    }
+  })
+  .catch(error => {
+    console.error('Ошибка запроса:', error);
+  });
+
+            // console.log(res)
+
+        }
+        const fileInput = document.getElementById('fileInput');
+        fileInput.addEventListener("change", (e) => {
+            if (!fileInput) return;
+            // console.log("q")
+            request(e)
+        });
+
+    const scene = new THREE.Scene();
+    const camera = new THREE.PerspectiveCamera(
+      75,
+      window.innerWidth / window.innerHeight,
+      0.1,
+      2000
+    );
+    const renderer = new THREE.WebGLRenderer({ antialias: true });
+    renderer.setSize(window.innerWidth, window.innerHeight);
+    document.body.appendChild(renderer.domElement);
+
+    const controls = new THREE.OrbitControls(camera, renderer.domElement);
+controls.enableDamping = true; // Плавность управления
+controls.dampingFactor = 0.05;
+
+controls.screenSpacePanning = false; // Если true — панорамирует в экранных координатах
+controls.minDistance = 10; // Минимальное приближение
+controls.maxDistance = 1000; // Максимальное отдаление
+
+controls.maxPolarAngle = Math.PI / 2; // Ограничить наклон вниз
+
+    // Группа для точек
+    const pointsGroup = new THREE.Group();
+    scene.add(pointsGroup);
+
+    const pointMaterialGreen = new THREE.PointsMaterial({
+        color:0x00ff00,//зелёный
+        size: 5,
+        sizeAttenuation: false,
+    });
+    const pointMaterialRed = new THREE.PointsMaterial({
+        color:0xff0000,//зелёный
+        size: 10,
+        sizeAttenuation: false,
+    });
+    const pointMaterialYellow = new THREE.PointsMaterial({
+        color:0xffff00,//зелёный
+        size: 10,
+        sizeAttenuation: false,
+    });
+
+    // Параметры воспроизведения
+    let currentIndex = 0;
+    // let maxIndex = Math.max(...Object.values(pointsData).map(arr => arr.length)) - 1;
+    let maxIndex = 1000
+
+    let intervalId = null;
+    let isPlaying = false;
+
+    function updateScene(index) {
+      // Удаление старых точек
+      while (pointsGroup.children.length > 0) {
+        pointsGroup.remove(pointsGroup.children[0]);
+      }
+      
+      for (const drone in pointsData) {
+        const point = pointsData[drone][index];
+        // console.log([point.x, point.y, point.z])
+        if (point) {
+          const geometry = new THREE.BufferGeometry();
+          geometry.setAttribute(
+            "position",
+            new THREE.Float32BufferAttribute([point.x, point.y, point.z], 3)
+          );
+          if(point.Collision){
+            console.log("T")
+            if(point.Collision === "falseCollision"){
+              const dot = new THREE.Points(geometry, pointMaterialYellow);
+              pointsGroup.add(dot);
+            }else{
+              const dot = new THREE.Points(geometry, pointMaterialRed);
+              pointsGroup.add(dot);
+            }
+          }else{
+            const dot = new THREE.Points(geometry, pointMaterialGreen);
+            pointsGroup.add(dot);
+          }
+          
+        }
+      }
+
+      document.getElementById("timeDisplay").textContent = `${index * timeStep}ms`;
+      document.getElementById("timeSlider").value = index * timeStep;
+    }
+
+    // Интервальная анимация
+    function startPlayback() {
+      if (intervalId) clearInterval(intervalId);
+      isPlaying = true;
+      intervalId = setInterval(() => {
+        if (!isPlaying) return;
+        updateScene(currentIndex);
+        currentIndex++;
+        if (currentIndex > maxIndex) currentIndex = 0;
+      }, timeStep);
+    }
+
+    function stopPlayback() {
+      isPlaying = false;
+      if (intervalId) clearInterval(intervalId);
+    }
+
+    // Слушатели
+    document.getElementById("play").addEventListener("click", () => {
+      startPlayback();
+    });
+
+    document.getElementById("pause").addEventListener("click", () => {
+      stopPlayback();
+    });
+
+    document.getElementById("timeSlider").addEventListener("input", (e) => {
+      const time = parseInt(e.target.value);
+      currentIndex = time / timeStep;
+      updateScene(currentIndex);
+    });
+
+    // Камера
+    camera.position.set(0, 0, 1000);
+    renderer.setAnimationLoop(() => {
+      renderer.render(scene, camera);
+    });
+    </script>
+</body>
+</html>

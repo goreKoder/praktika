@@ -1,0 +1,7938 @@
+{
+  "drone1": [
+    {
+      "time": 0,
+      "position": [
+        108,
+        443
+      ],
+      "altitude": 227
+    },
+    {
+      "time": 15,
+      "position": [
+        269,
+        163
+      ],
+      "altitude": 232
+    },
+    {
+      "time": 33,
+      "position": [
+        29,
+        347
+      ],
+      "altitude": 359
+    },
+    {
+      "time": 37,
+      "position": [
+        22,
+        33
+      ],
+      "altitude": 230
+    }
+  ],
+  "drone2": [
+    {
+      "time": 0,
+      "position": [
+        150,
+        305
+      ],
+      "altitude": 352
+    },
+    {
+      "time": 11,
+      "position": [
+        264,
+        293
+      ],
+      "altitude": 359
+    },
+    {
+      "time": 34,
+      "position": [
+        364,
+        476
+      ],
+      "altitude": 258
+    },
+    {
+      "time": 36,
+      "position": [
+        46,
+        23
+      ],
+      "altitude": 238
+    },
+    {
+      "time": 39,
+      "position": [
+        367,
+        370
+      ],
+      "altitude": 239
+    },
+    {
+      "time": 45,
+      "position": [
+        13,
+        39
+      ],
+      "altitude": 275
+    },
+    {
+      "time": 47,
+      "position": [
+        322,
+        63
+      ],
+      "altitude": 246
+    },
+    {
+      "time": 49,
+      "position": [
+        434,
+        155
+      ],
+      "altitude": 219
+    }
+  ],
+  "drone3": [
+    {
+      "time": 0,
+      "position": [
+        485,
+        344
+      ],
+      "altitude": 294
+    },
+    {
+      "time": 6,
+      "position": [
+        165,
+        368
+      ],
+      "altitude": 346
+    },
+    {
+      "time": 16,
+      "position": [
+        74,
+        17
+      ],
+      "altitude": 218
+    },
+    {
+      "time": 19,
+      "position": [
+        96,
+        319
+      ],
+      "altitude": 399
+    },
+    {
+      "time": 24,
+      "position": [
+        179,
+        246
+      ],
+      "altitude": 379
+    },
+    {
+      "time": 33,
+      "position": [
+        410,
+        485
+      ],
+      "altitude": 369
+    },
+    {
+      "time": 34,
+      "position": [
+        189,
+        162
+      ],
+      "altitude": 250
+    },
+    {
+      "time": 39,
+      "position": [
+        391,
+        497
+      ],
+      "altitude": 261
+    },
+    {
+      "time": 41,
+      "position": [
+        348,
+        360
+      ],
+      "altitude": 400
+    },
+    {
+      "time": 57,
+      "position": [
+        306,
+        477
+      ],
+      "altitude": 333
+    },
+    {
+      "time": 60,
+      "position": [
+        414,
+        353
+      ],
+      "altitude": 353
+    }
+  ],
+  "drone4": [
+    {
+      "time": 0,
+      "position": [
+        51,
+        79
+      ],
+      "altitude": 362
+    },
+    {
+      "time": 10,
+      "position": [
+        218,
+        272
+      ],
+      "altitude": 369
+    },
+    {
+      "time": 19,
+      "position": [
+        195,
+        426
+      ],
+      "altitude": 228
+    },
+    {
+      "time": 35,
+      "position": [
+        318,
+        197
+      ],
+      "altitude": 247
+    }
+  ],
+  "drone5": [
+    {
+      "time": 0,
+      "position": [
+        345,
+        280
+      ],
+      "altitude": 354
+    },
+    {
+      "time": 15,
+      "position": [
+        1,
+        496
+      ],
+      "altitude": 339
+    },
+    {
+      "time": 16,
+      "position": [
+        19,
+        400
+      ],
+      "altitude": 288
+    },
+    {
+      "time": 19,
+      "position": [
+        367,
+        137
+      ],
+      "altitude": 204
+    },
+    {
+      "time": 21,
+      "position": [
+        23,
+        292
+      ],
+      "altitude": 238
+    },
+    {
+      "time": 22,
+      "position": [
+        351,
+        445
+      ],
+      "altitude": 320
+    },
+    {
+      "time": 23,
+      "position": [
+        295,
+        105
+      ],
+      "altitude": 398
+    },
+    {
+      "time": 24,
+      "position": [
+        40,
+        325
+      ],
+      "altitude": 379
+    },
+    {
+      "time": 26,
+      "position": [
+        290,
+        433
+      ],
+      "altitude": 217
+    },
+    {
+      "time": 27,
+      "position": [
+        284,
+        173
+      ],
+      "altitude": 217
+    },
+    {
+      "time": 30,
+      "position": [
+        385,
+        182
+      ],
+      "altitude": 274
+    },
+    {
+      "time": 40,
+      "position": [
+        93,
+        324
+      ],
+      "altitude": 333
+    },
+    {
+      "time": 42,
+      "position": [
+        281,
+        64
+      ],
+      "altitude": 348
+    },
+    {
+      "time": 51,
+      "position": [
+        205,
+        397
+      ],
+      "altitude": 388
+    },
+    {
+      "time": 52,
+      "position": [
+        290,
+        233
+      ],
+      "altitude": 344
+    },
+    {
+      "time": 57,
+      "position": [
+        481,
+        129
+      ],
+      "altitude": 242
+    }
+  ],
+  "drone6": [
+    {
+      "time": 0,
+      "position": [
+        218,
+        20
+      ],
+      "altitude": 349
+    },
+    {
+      "time": 6,
+      "position": [
+        213,
+        478
+      ],
+      "altitude": 271
+    },
+    {
+      "time": 7,
+      "position": [
+        341,
+        74
+      ],
+      "altitude": 353
+    },
+    {
+      "time": 11,
+      "position": [
+        350,
+        500
+      ],
+      "altitude": 227
+    },
+    {
+      "time": 15,
+      "position": [
+        132,
+        172
+      ],
+      "altitude": 340
+    },
+    {
+      "time": 16,
+      "position": [
+        355,
+        348
+      ],
+      "altitude": 241
+    },
+    {
+      "time": 25,
+      "position": [
+        21,
+        75
+      ],
+      "altitude": 394
+    },
+    {
+      "time": 31,
+      "position": [
+        160,
+        277
+      ],
+      "altitude": 264
+    },
+    {
+      "time": 49,
+      "position": [
+        68,
+        45
+      ],
+      "altitude": 272
+    },
+    {
+      "time": 53,
+      "position": [
+        52,
+        312
+      ],
+      "altitude": 350
+    },
+    {
+      "time": 55,
+      "position": [
+        183,
+        469
+      ],
+      "altitude": 281
+    }
+  ],
+  "drone7": [
+    {
+      "time": 0,
+      "position": [
+        237,
+        440
+      ],
+      "altitude": 397
+    },
+    {
+      "time": 5,
+      "position": [
+        428,
+        169
+      ],
+      "altitude": 206
+    },
+    {
+      "time": 6,
+      "position": [
+        231,
+        386
+      ],
+      "altitude": 231
+    },
+    {
+      "time": 15,
+      "position": [
+        345,
+        292
+      ],
+      "altitude": 222
+    },
+    {
+      "time": 16,
+      "position": [
+        483,
+        259
+      ],
+      "altitude": 242
+    },
+    {
+      "time": 28,
+      "position": [
+        341,
+        410
+      ],
+      "altitude": 228
+    },
+    {
+      "time": 32,
+      "position": [
+        190,
+        94
+      ],
+      "altitude": 360
+    },
+    {
+      "time": 38,
+      "position": [
+        145,
+        106
+      ],
+      "altitude": 261
+    },
+    {
+      "time": 39,
+      "position": [
+        122,
+        33
+      ],
+      "altitude": 306
+    },
+    {
+      "time": 46,
+      "position": [
+        69,
+        340
+      ],
+      "altitude": 301
+    },
+    {
+      "time": 49,
+      "position": [
+        396,
+        263
+      ],
+      "altitude": 204
+    },
+    {
+      "time": 50,
+      "position": [
+        147,
+        191
+      ],
+      "altitude": 313
+    },
+    {
+      "time": 51,
+      "position": [
+        397,
+        11
+      ],
+      "altitude": 249
+    },
+    {
+      "time": 56,
+      "position": [
+        408,
+        260
+      ],
+      "altitude": 251
+    }
+  ],
+  "drone8": [
+    {
+      "time": 0,
+      "position": [
+        207,
+        192
+      ],
+      "altitude": 270
+    },
+    {
+      "time": 13,
+      "position": [
+        60,
+        87
+      ],
+      "altitude": 246
+    },
+    {
+      "time": 21,
+      "position": [
+        479,
+        91
+      ],
+      "altitude": 341
+    },
+    {
+      "time": 23,
+      "position": [
+        377,
+        278
+      ],
+      "altitude": 350
+    },
+    {
+      "time": 28,
+      "position": [
+        60,
+        33
+      ],
+      "altitude": 324
+    },
+    {
+      "time": 31,
+      "position": [
+        376,
+        222
+      ],
+      "altitude": 269
+    },
+    {
+      "time": 32,
+      "position": [
+        182,
+        482
+      ],
+      "altitude": 285
+    },
+    {
+      "time": 54,
+      "position": [
+        53,
+        251
+      ],
+      "altitude": 335
+    },
+    {
+      "time": 60,
+      "position": [
+        330,
+        143
+      ],
+      "altitude": 302
+    }
+  ],
+  "drone9": [
+    {
+      "time": 0,
+      "position": [
+        303,
+        335
+      ],
+      "altitude": 326
+    },
+    {
+      "time": 7,
+      "position": [
+        237,
+        372
+      ],
+      "altitude": 329
+    },
+    {
+      "time": 15,
+      "position": [
+        200,
+        48
+      ],
+      "altitude": 236
+    },
+    {
+      "time": 17,
+      "position": [
+        204,
+        282
+      ],
+      "altitude": 375
+    },
+    {
+      "time": 20,
+      "position": [
+        178,
+        69
+      ],
+      "altitude": 375
+    },
+    {
+      "time": 26,
+      "position": [
+        457,
+        374
+      ],
+      "altitude": 202
+    },
+    {
+      "time": 29,
+      "position": [
+        330,
+        66
+      ],
+      "altitude": 353
+    },
+    {
+      "time": 45,
+      "position": [
+        300,
+        469
+      ],
+      "altitude": 234
+    }
+  ],
+  "drone10": [
+    {
+      "time": 0,
+      "position": [
+        452,
+        137
+      ],
+      "altitude": 396
+    },
+    {
+      "time": 5,
+      "position": [
+        43,
+        455
+      ],
+      "altitude": 281
+    },
+    {
+      "time": 11,
+      "position": [
+        405,
+        196
+      ],
+      "altitude": 240
+    },
+    {
+      "time": 16,
+      "position": [
+        91,
+        391
+      ],
+      "altitude": 227
+    },
+    {
+      "time": 45,
+      "position": [
+        129,
+        315
+      ],
+      "altitude": 343
+    },
+    {
+      "time": 49,
+      "position": [
+        258,
+        450
+      ],
+      "altitude": 284
+    },
+    {
+      "time": 57,
+      "position": [
+        248,
+        473
+      ],
+      "altitude": 257
+    }
+  ],
+  "drone11": [
+    {
+      "time": 0,
+      "position": [
+        423,
+        317
+      ],
+      "altitude": 210
+    },
+    {
+      "time": 13,
+      "position": [
+        357,
+        379
+      ],
+      "altitude": 201
+    },
+    {
+      "time": 17,
+      "position": [
+        396,
+        25
+      ],
+      "altitude": 219
+    },
+    {
+      "time": 20,
+      "position": [
+        317,
+        218
+      ],
+      "altitude": 369
+    },
+    {
+      "time": 25,
+      "position": [
+        222,
+        395
+      ],
+      "altitude": 288
+    },
+    {
+      "time": 27,
+      "position": [
+        156,
+        336
+      ],
+      "altitude": 237
+    },
+    {
+      "time": 28,
+      "position": [
+        128,
+        439
+      ],
+      "altitude": 330
+    },
+    {
+      "time": 39,
+      "position": [
+        367,
+        386
+      ],
+      "altitude": 217
+    },
+    {
+      "time": 42,
+      "position": [
+        258,
+        25
+      ],
+      "altitude": 289
+    },
+    {
+      "time": 43,
+      "position": [
+        15,
+        99
+      ],
+      "altitude": 224
+    },
+    {
+      "time": 44,
+      "position": [
+        137,
+        103
+      ],
+      "altitude": 216
+    },
+    {
+      "time": 46,
+      "position": [
+        395,
+        52
+      ],
+      "altitude": 278
+    },
+    {
+      "time": 53,
+      "position": [
+        458,
+        142
+      ],
+      "altitude": 311
+    },
+    {
+      "time": 60,
+      "position": [
+        228,
+        148
+      ],
+      "altitude": 314
+    }
+  ],
+  "drone12": [
+    {
+      "time": 0,
+      "position": [
+        159,
+        440
+      ],
+      "altitude": 285
+    },
+    {
+      "time": 16,
+      "position": [
+        275,
+        281
+      ],
+      "altitude": 311
+    },
+    {
+      "time": 20,
+      "position": [
+        75,
+        242
+      ],
+      "altitude": 202
+    },
+    {
+      "time": 30,
+      "position": [
+        314,
+        427
+      ],
+      "altitude": 266
+    },
+    {
+      "time": 31,
+      "position": [
+        64,
+        393
+      ],
+      "altitude": 298
+    },
+    {
+      "time": 41,
+      "position": [
+        55,
+        42
+      ],
+      "altitude": 353
+    },
+    {
+      "time": 49,
+      "position": [
+        0,
+        451
+      ],
+      "altitude": 310
+    }
+  ],
+  "drone13": [
+    {
+      "time": 0,
+      "position": [
+        428,
+        388
+      ],
+      "altitude": 345
+    },
+    {
+      "time": 23,
+      "position": [
+        168,
+        94
+      ],
+      "altitude": 294
+    },
+    {
+      "time": 24,
+      "position": [
+        287,
+        334
+      ],
+      "altitude": 253
+    },
+    {
+      "time": 42,
+      "position": [
+        168,
+        480
+      ],
+      "altitude": 354
+    },
+    {
+      "time": 53,
+      "position": [
+        72,
+        302
+      ],
+      "altitude": 338
+    },
+    {
+      "time": 56,
+      "position": [
+        151,
+        60
+      ],
+      "altitude": 370
+    },
+    {
+      "time": 57,
+      "position": [
+        463,
+        389
+      ],
+      "altitude": 315
+    }
+  ],
+  "drone14": [
+    {
+      "time": 0,
+      "position": [
+        14,
+        281
+      ],
+      "altitude": 317
+    },
+    {
+      "time": 5,
+      "position": [
+        193,
+        78
+      ],
+      "altitude": 302
+    },
+    {
+      "time": 9,
+      "position": [
+        227,
+        119
+      ],
+      "altitude": 372
+    },
+    {
+      "time": 13,
+      "position": [
+        43,
+        87
+      ],
+      "altitude": 288
+    },
+    {
+      "time": 14,
+      "position": [
+        311,
+        118
+      ],
+      "altitude": 373
+    },
+    {
+      "time": 17,
+      "position": [
+        158,
+        82
+      ],
+      "altitude": 317
+    },
+    {
+      "time": 22,
+      "position": [
+        67,
+        419
+      ],
+      "altitude": 299
+    },
+    {
+      "time": 29,
+      "position": [
+        73,
+        45
+      ],
+      "altitude": 386
+    },
+    {
+      "time": 34,
+      "position": [
+        159,
+        433
+      ],
+      "altitude": 311
+    },
+    {
+      "time": 35,
+      "position": [
+        80,
+        117
+      ],
+      "altitude": 390
+    },
+    {
+      "time": 36,
+      "position": [
+        399,
+        362
+      ],
+      "altitude": 226
+    },
+    {
+      "time": 42,
+      "position": [
+        499,
+        402
+      ],
+      "altitude": 348
+    },
+    {
+      "time": 52,
+      "position": [
+        10,
+        127
+      ],
+      "altitude": 272
+    },
+    {
+      "time": 55,
+      "position": [
+        225,
+        201
+      ],
+      "altitude": 359
+    }
+  ],
+  "drone15": [
+    {
+      "time": 0,
+      "position": [
+        215,
+        77
+      ],
+      "altitude": 292
+    },
+    {
+      "time": 10,
+      "position": [
+        276,
+        81
+      ],
+      "altitude": 379
+    },
+    {
+      "time": 17,
+      "position": [
+        58,
+        308
+      ],
+      "altitude": 205
+    },
+    {
+      "time": 35,
+      "position": [
+        186,
+        369
+      ],
+      "altitude": 268
+    },
+    {
+      "time": 42,
+      "position": [
+        40,
+        323
+      ],
+      "altitude": 329
+    },
+    {
+      "time": 45,
+      "position": [
+        370,
+        44
+      ],
+      "altitude": 285
+    },
+    {
+      "time": 49,
+      "position": [
+        10,
+        238
+      ],
+      "altitude": 264
+    },
+    {
+      "time": 53,
+      "position": [
+        145,
+        29
+      ],
+      "altitude": 244
+    }
+  ],
+  "drone16": [
+    {
+      "time": 0,
+      "position": [
+        240,
+        307
+      ],
+      "altitude": 280
+    },
+    {
+      "time": 6,
+      "position": [
+        324,
+        318
+      ],
+      "altitude": 312
+    },
+    {
+      "time": 7,
+      "position": [
+        70,
+        29
+      ],
+      "altitude": 281
+    },
+    {
+      "time": 15,
+      "position": [
+        482,
+        328
+      ],
+      "altitude": 361
+    },
+    {
+      "time": 17,
+      "position": [
+        241,
+        268
+      ],
+      "altitude": 272
+    },
+    {
+      "time": 18,
+      "position": [
+        256,
+        99
+      ],
+      "altitude": 367
+    },
+    {
+      "time": 27,
+      "position": [
+        47,
+        57
+      ],
+      "altitude": 381
+    },
+    {
+      "time": 28,
+      "position": [
+        461,
+        22
+      ],
+      "altitude": 366
+    },
+    {
+      "time": 29,
+      "position": [
+        143,
+        202
+      ],
+      "altitude": 231
+    },
+    {
+      "time": 31,
+      "position": [
+        108,
+        350
+      ],
+      "altitude": 333
+    },
+    {
+      "time": 34,
+      "position": [
+        464,
+        222
+      ],
+      "altitude": 394
+    },
+    {
+      "time": 44,
+      "position": [
+        401,
+        31
+      ],
+      "altitude": 391
+    },
+    {
+      "time": 47,
+      "position": [
+        473,
+        270
+      ],
+      "altitude": 347
+    },
+    {
+      "time": 50,
+      "position": [
+        498,
+        92
+      ],
+      "altitude": 248
+    }
+  ],
+  "drone17": [
+    {
+      "time": 0,
+      "position": [
+        125,
+        248
+      ],
+      "altitude": 345
+    },
+    {
+      "time": 16,
+      "position": [
+        74,
+        437
+      ],
+      "altitude": 292
+    },
+    {
+      "time": 19,
+      "position": [
+        252,
+        63
+      ],
+      "altitude": 259
+    },
+    {
+      "time": 26,
+      "position": [
+        15,
+        8
+      ],
+      "altitude": 397
+    },
+    {
+      "time": 42,
+      "position": [
+        455,
+        350
+      ],
+      "altitude": 318
+    },
+    {
+      "time": 44,
+      "position": [
+        228,
+        218
+      ],
+      "altitude": 212
+    },
+    {
+      "time": 49,
+      "position": [
+        44,
+        302
+      ],
+      "altitude": 331
+    },
+    {
+      "time": 56,
+      "position": [
+        158,
+        477
+      ],
+      "altitude": 235
+    },
+    {
+      "time": 60,
+      "position": [
+        342,
+        334
+      ],
+      "altitude": 370
+    }
+  ],
+  "drone18": [
+    {
+      "time": 0,
+      "position": [
+        17,
+        99
+      ],
+      "altitude": 302
+    },
+    {
+      "time": 24,
+      "position": [
+        449,
+        463
+      ],
+      "altitude": 342
+    },
+    {
+      "time": 26,
+      "position": [
+        54,
+        372
+      ],
+      "altitude": 322
+    },
+    {
+      "time": 50,
+      "position": [
+        17,
+        280
+      ],
+      "altitude": 287
+    },
+    {
+      "time": 52,
+      "position": [
+        426,
+        312
+      ],
+      "altitude": 306
+    }
+  ],
+  "drone19": [
+    {
+      "time": 0,
+      "position": [
+        222,
+        149
+      ],
+      "altitude": 200
+    },
+    {
+      "time": 15,
+      "position": [
+        277,
+        259
+      ],
+      "altitude": 322
+    },
+    {
+      "time": 22,
+      "position": [
+        392,
+        186
+      ],
+      "altitude": 203
+    },
+    {
+      "time": 27,
+      "position": [
+        372,
+        1
+      ],
+      "altitude": 218
+    },
+    {
+      "time": 30,
+      "position": [
+        408,
+        1
+      ],
+      "altitude": 299
+    },
+    {
+      "time": 33,
+      "position": [
+        294,
+        121
+      ],
+      "altitude": 281
+    },
+    {
+      "time": 34,
+      "position": [
+        151,
+        115
+      ],
+      "altitude": 264
+    },
+    {
+      "time": 35,
+      "position": [
+        373,
+        147
+      ],
+      "altitude": 245
+    },
+    {
+      "time": 36,
+      "position": [
+        350,
+        411
+      ],
+      "altitude": 310
+    },
+    {
+      "time": 37,
+      "position": [
+        371,
+        11
+      ],
+      "altitude": 391
+    },
+    {
+      "time": 39,
+      "position": [
+        274,
+        9
+      ],
+      "altitude": 384
+    },
+    {
+      "time": 40,
+      "position": [
+        101,
+        55
+      ],
+      "altitude": 335
+    },
+    {
+      "time": 42,
+      "position": [
+        492,
+        137
+      ],
+      "altitude": 305
+    },
+    {
+      "time": 50,
+      "position": [
+        43,
+        326
+      ],
+      "altitude": 308
+    }
+  ],
+  "drone20": [
+    {
+      "time": 0,
+      "position": [
+        383,
+        417
+      ],
+      "altitude": 285
+    },
+    {
+      "time": 13,
+      "position": [
+        406,
+        43
+      ],
+      "altitude": 233
+    },
+    {
+      "time": 14,
+      "position": [
+        149,
+        405
+      ],
+      "altitude": 322
+    },
+    {
+      "time": 17,
+      "position": [
+        94,
+        459
+      ],
+      "altitude": 262
+    }
+  ],
+  "drone21": [
+    {
+      "time": 0,
+      "position": [
+        411,
+        144
+      ],
+      "altitude": 258
+    },
+    {
+      "time": 7,
+      "position": [
+        314,
+        203
+      ],
+      "altitude": 202
+    },
+    {
+      "time": 22,
+      "position": [
+        149,
+        144
+      ],
+      "altitude": 217
+    },
+    {
+      "time": 28,
+      "position": [
+        330,
+        5
+      ],
+      "altitude": 391
+    },
+    {
+      "time": 29,
+      "position": [
+        309,
+        124
+      ],
+      "altitude": 348
+    },
+    {
+      "time": 51,
+      "position": [
+        211,
+        410
+      ],
+      "altitude": 282
+    },
+    {
+      "time": 52,
+      "position": [
+        165,
+        477
+      ],
+      "altitude": 243
+    },
+    {
+      "time": 58,
+      "position": [
+        353,
+        300
+      ],
+      "altitude": 351
+    },
+    {
+      "time": 59,
+      "position": [
+        426,
+        244
+      ],
+      "altitude": 347
+    }
+  ],
+  "drone22": [
+    {
+      "time": 0,
+      "position": [
+        387,
+        367
+      ],
+      "altitude": 217
+    },
+    {
+      "time": 10,
+      "position": [
+        181,
+        102
+      ],
+      "altitude": 396
+    },
+    {
+      "time": 13,
+      "position": [
+        312,
+        297
+      ],
+      "altitude": 322
+    },
+    {
+      "time": 14,
+      "position": [
+        251,
+        332
+      ],
+      "altitude": 347
+    },
+    {
+      "time": 17,
+      "position": [
+        294,
+        25
+      ],
+      "altitude": 367
+    },
+    {
+      "time": 25,
+      "position": [
+        253,
+        285
+      ],
+      "altitude": 370
+    },
+    {
+      "time": 33,
+      "position": [
+        117,
+        432
+      ],
+      "altitude": 345
+    },
+    {
+      "time": 36,
+      "position": [
+        238,
+        372
+      ],
+      "altitude": 343
+    },
+    {
+      "time": 39,
+      "position": [
+        282,
+        421
+      ],
+      "altitude": 383
+    },
+    {
+      "time": 50,
+      "position": [
+        480,
+        368
+      ],
+      "altitude": 395
+    },
+    {
+      "time": 53,
+      "position": [
+        450,
+        335
+      ],
+      "altitude": 272
+    },
+    {
+      "time": 58,
+      "position": [
+        237,
+        226
+      ],
+      "altitude": 213
+    }
+  ],
+  "drone23": [
+    {
+      "time": 0,
+      "position": [
+        299,
+        135
+      ],
+      "altitude": 339
+    },
+    {
+      "time": 7,
+      "position": [
+        280,
+        331
+      ],
+      "altitude": 284
+    },
+    {
+      "time": 8,
+      "position": [
+        378,
+        351
+      ],
+      "altitude": 220
+    },
+    {
+      "time": 21,
+      "position": [
+        494,
+        16
+      ],
+      "altitude": 277
+    },
+    {
+      "time": 22,
+      "position": [
+        313,
+        404
+      ],
+      "altitude": 287
+    },
+    {
+      "time": 38,
+      "position": [
+        499,
+        68
+      ],
+      "altitude": 381
+    },
+    {
+      "time": 56,
+      "position": [
+        384,
+        286
+      ],
+      "altitude": 268
+    }
+  ],
+  "drone24": [
+    {
+      "time": 0,
+      "position": [
+        222,
+        500
+      ],
+      "altitude": 355
+    },
+    {
+      "time": 5,
+      "position": [
+        52,
+        223
+      ],
+      "altitude": 330
+    },
+    {
+      "time": 26,
+      "position": [
+        374,
+        154
+      ],
+      "altitude": 216
+    },
+    {
+      "time": 27,
+      "position": [
+        167,
+        486
+      ],
+      "altitude": 353
+    },
+    {
+      "time": 28,
+      "position": [
+        476,
+        179
+      ],
+      "altitude": 355
+    },
+    {
+      "time": 40,
+      "position": [
+        270,
+        254
+      ],
+      "altitude": 209
+    },
+    {
+      "time": 52,
+      "position": [
+        30,
+        280
+      ],
+      "altitude": 334
+    },
+    {
+      "time": 55,
+      "position": [
+        135,
+        331
+      ],
+      "altitude": 379
+    },
+    {
+      "time": 60,
+      "position": [
+        296,
+        265
+      ],
+      "altitude": 337
+    }
+  ],
+  "drone25": [
+    {
+      "time": 0,
+      "position": [
+        353,
+        283
+      ],
+      "altitude": 399
+    },
+    {
+      "time": 14,
+      "position": [
+        290,
+        171
+      ],
+      "altitude": 354
+    },
+    {
+      "time": 16,
+      "position": [
+        328,
+        184
+      ],
+      "altitude": 273
+    },
+    {
+      "time": 31,
+      "position": [
+        430,
+        71
+      ],
+      "altitude": 303
+    },
+    {
+      "time": 32,
+      "position": [
+        210,
+        400
+      ],
+      "altitude": 296
+    },
+    {
+      "time": 33,
+      "position": [
+        388,
+        66
+      ],
+      "altitude": 270
+    },
+    {
+      "time": 35,
+      "position": [
+        60,
+        201
+      ],
+      "altitude": 303
+    },
+    {
+      "time": 48,
+      "position": [
+        125,
+        20
+      ],
+      "altitude": 277
+    },
+    {
+      "time": 56,
+      "position": [
+        83,
+        193
+      ],
+      "altitude": 364
+    }
+  ],
+  "drone26": [
+    {
+      "time": 0,
+      "position": [
+        358,
+        42
+      ],
+      "altitude": 381
+    },
+    {
+      "time": 18,
+      "position": [
+        114,
+        121
+      ],
+      "altitude": 391
+    },
+    {
+      "time": 43,
+      "position": [
+        223,
+        272
+      ],
+      "altitude": 229
+    },
+    {
+      "time": 45,
+      "position": [
+        162,
+        390
+      ],
+      "altitude": 268
+    },
+    {
+      "time": 58,
+      "position": [
+        85,
+        344
+      ],
+      "altitude": 381
+    }
+  ],
+  "drone27": [
+    {
+      "time": 0,
+      "position": [
+        347,
+        155
+      ],
+      "altitude": 296
+    },
+    {
+      "time": 39,
+      "position": [
+        251,
+        19
+      ],
+      "altitude": 250
+    },
+    {
+      "time": 55,
+      "position": [
+        21,
+        3
+      ],
+      "altitude": 389
+    },
+    {
+      "time": 60,
+      "position": [
+        197,
+        453
+      ],
+      "altitude": 373
+    }
+  ],
+  "drone28": [
+    {
+      "time": 0,
+      "position": [
+        123,
+        187
+      ],
+      "altitude": 221
+    },
+    {
+      "time": 15,
+      "position": [
+        243,
+        115
+      ],
+      "altitude": 286
+    },
+    {
+      "time": 39,
+      "position": [
+        177,
+        187
+      ],
+      "altitude": 384
+    },
+    {
+      "time": 44,
+      "position": [
+        48,
+        235
+      ],
+      "altitude": 351
+    },
+    {
+      "time": 51,
+      "position": [
+        288,
+        470
+      ],
+      "altitude": 376
+    },
+    {
+      "time": 56,
+      "position": [
+        217,
+        167
+      ],
+      "altitude": 276
+    }
+  ],
+  "drone29": [
+    {
+      "time": 0,
+      "position": [
+        1,
+        95
+      ],
+      "altitude": 372
+    },
+    {
+      "time": 8,
+      "position": [
+        207,
+        384
+      ],
+      "altitude": 309
+    },
+    {
+      "time": 12,
+      "position": [
+        401,
+        162
+      ],
+      "altitude": 251
+    },
+    {
+      "time": 18,
+      "position": [
+        389,
+        498
+      ],
+      "altitude": 373
+    },
+    {
+      "time": 21,
+      "position": [
+        411,
+        141
+      ],
+      "altitude": 267
+    },
+    {
+      "time": 26,
+      "position": [
+        380,
+        72
+      ],
+      "altitude": 368
+    },
+    {
+      "time": 28,
+      "position": [
+        48,
+        74
+      ],
+      "altitude": 293
+    },
+    {
+      "time": 34,
+      "position": [
+        16,
+        314
+      ],
+      "altitude": 328
+    },
+    {
+      "time": 41,
+      "position": [
+        319,
+        199
+      ],
+      "altitude": 288
+    },
+    {
+      "time": 52,
+      "position": [
+        318,
+        22
+      ],
+      "altitude": 236
+    },
+    {
+      "time": 53,
+      "position": [
+        447,
+        66
+      ],
+      "altitude": 258
+    },
+    {
+      "time": 55,
+      "position": [
+        244,
+        353
+      ],
+      "altitude": 309
+    },
+    {
+      "time": 58,
+      "position": [
+        490,
+        302
+      ],
+      "altitude": 312
+    }
+  ],
+  "drone30": [
+    {
+      "time": 0,
+      "position": [
+        56,
+        36
+      ],
+      "altitude": 241
+    },
+    {
+      "time": 9,
+      "position": [
+        93,
+        128
+      ],
+      "altitude": 232
+    },
+    {
+      "time": 12,
+      "position": [
+        302,
+        459
+      ],
+      "altitude": 260
+    },
+    {
+      "time": 21,
+      "position": [
+        253,
+        487
+      ],
+      "altitude": 382
+    },
+    {
+      "time": 25,
+      "position": [
+        25,
+        152
+      ],
+      "altitude": 268
+    },
+    {
+      "time": 27,
+      "position": [
+        404,
+        417
+      ],
+      "altitude": 305
+    },
+    {
+      "time": 33,
+      "position": [
+        95,
+        126
+      ],
+      "altitude": 393
+    },
+    {
+      "time": 36,
+      "position": [
+        280,
+        241
+      ],
+      "altitude": 225
+    },
+    {
+      "time": 43,
+      "position": [
+        12,
+        421
+      ],
+      "altitude": 233
+    },
+    {
+      "time": 57,
+      "position": [
+        193,
+        69
+      ],
+      "altitude": 223
+    },
+    {
+      "time": 59,
+      "position": [
+        253,
+        372
+      ],
+      "altitude": 295
+    }
+  ],
+  "drone31": [
+    {
+      "time": 0,
+      "position": [
+        181,
+        244
+      ],
+      "altitude": 346
+    },
+    {
+      "time": 14,
+      "position": [
+        241,
+        37
+      ],
+      "altitude": 385
+    },
+    {
+      "time": 20,
+      "position": [
+        499,
+        73
+      ],
+      "altitude": 295
+    },
+    {
+      "time": 26,
+      "position": [
+        89,
+        30
+      ],
+      "altitude": 242
+    },
+    {
+      "time": 29,
+      "position": [
+        312,
+        51
+      ],
+      "altitude": 366
+    },
+    {
+      "time": 32,
+      "position": [
+        176,
+        74
+      ],
+      "altitude": 231
+    },
+    {
+      "time": 36,
+      "position": [
+        196,
+        190
+      ],
+      "altitude": 212
+    },
+    {
+      "time": 45,
+      "position": [
+        128,
+        273
+      ],
+      "altitude": 273
+    },
+    {
+      "time": 57,
+      "position": [
+        129,
+        208
+      ],
+      "altitude": 345
+    }
+  ],
+  "drone32": [
+    {
+      "time": 0,
+      "position": [
+        310,
+        220
+      ],
+      "altitude": 395
+    },
+    {
+      "time": 6,
+      "position": [
+        153,
+        396
+      ],
+      "altitude": 204
+    },
+    {
+      "time": 8,
+      "position": [
+        395,
+        207
+      ],
+      "altitude": 285
+    },
+    {
+      "time": 31,
+      "position": [
+        165,
+        29
+      ],
+      "altitude": 391
+    },
+    {
+      "time": 33,
+      "position": [
+        121,
+        484
+      ],
+      "altitude": 243
+    },
+    {
+      "time": 35,
+      "position": [
+        39,
+        232
+      ],
+      "altitude": 215
+    },
+    {
+      "time": 36,
+      "position": [
+        114,
+        346
+      ],
+      "altitude": 395
+    },
+    {
+      "time": 40,
+      "position": [
+        53,
+        258
+      ],
+      "altitude": 322
+    },
+    {
+      "time": 54,
+      "position": [
+        273,
+        480
+      ],
+      "altitude": 213
+    },
+    {
+      "time": 57,
+      "position": [
+        248,
+        332
+      ],
+      "altitude": 385
+    },
+    {
+      "time": 58,
+      "position": [
+        336,
+        337
+      ],
+      "altitude": 259
+    },
+    {
+      "time": 59,
+      "position": [
+        173,
+        351
+      ],
+      "altitude": 369
+    },
+    {
+      "time": 60,
+      "position": [
+        56,
+        257
+      ],
+      "altitude": 335
+    }
+  ],
+  "drone33": [
+    {
+      "time": 0,
+      "position": [
+        141,
+        102
+      ],
+      "altitude": 285
+    },
+    {
+      "time": 8,
+      "position": [
+        332,
+        229
+      ],
+      "altitude": 366
+    },
+    {
+      "time": 14,
+      "position": [
+        390,
+        139
+      ],
+      "altitude": 359
+    },
+    {
+      "time": 26,
+      "position": [
+        187,
+        101
+      ],
+      "altitude": 279
+    },
+    {
+      "time": 36,
+      "position": [
+        266,
+        490
+      ],
+      "altitude": 308
+    },
+    {
+      "time": 38,
+      "position": [
+        401,
+        304
+      ],
+      "altitude": 372
+    },
+    {
+      "time": 59,
+      "position": [
+        356,
+        52
+      ],
+      "altitude": 255
+    }
+  ],
+  "drone34": [
+    {
+      "time": 0,
+      "position": [
+        207,
+        263
+      ],
+      "altitude": 321
+    },
+    {
+      "time": 20,
+      "position": [
+        419,
+        474
+      ],
+      "altitude": 324
+    },
+    {
+      "time": 25,
+      "position": [
+        443,
+        174
+      ],
+      "altitude": 348
+    },
+    {
+      "time": 26,
+      "position": [
+        483,
+        139
+      ],
+      "altitude": 236
+    },
+    {
+      "time": 27,
+      "position": [
+        487,
+        263
+      ],
+      "altitude": 241
+    },
+    {
+      "time": 28,
+      "position": [
+        401,
+        130
+      ],
+      "altitude": 241
+    },
+    {
+      "time": 33,
+      "position": [
+        278,
+        182
+      ],
+      "altitude": 397
+    },
+    {
+      "time": 43,
+      "position": [
+        320,
+        43
+      ],
+      "altitude": 290
+    },
+    {
+      "time": 46,
+      "position": [
+        292,
+        410
+      ],
+      "altitude": 399
+    },
+    {
+      "time": 47,
+      "position": [
+        65,
+        361
+      ],
+      "altitude": 286
+    },
+    {
+      "time": 49,
+      "position": [
+        346,
+        409
+      ],
+      "altitude": 310
+    },
+    {
+      "time": 50,
+      "position": [
+        336,
+        123
+      ],
+      "altitude": 224
+    },
+    {
+      "time": 54,
+      "position": [
+        442,
+        131
+      ],
+      "altitude": 349
+    },
+    {
+      "time": 57,
+      "position": [
+        133,
+        459
+      ],
+      "altitude": 268
+    },
+    {
+      "time": 58,
+      "position": [
+        238,
+        213
+      ],
+      "altitude": 247
+    },
+    {
+      "time": 59,
+      "position": [
+        219,
+        363
+      ],
+      "altitude": 351
+    }
+  ],
+  "drone35": [
+    {
+      "time": 0,
+      "position": [
+        319,
+        429
+      ],
+      "altitude": 296
+    },
+    {
+      "time": 6,
+      "position": [
+        30,
+        461
+      ],
+      "altitude": 201
+    },
+    {
+      "time": 10,
+      "position": [
+        8,
+        39
+      ],
+      "altitude": 295
+    },
+    {
+      "time": 11,
+      "position": [
+        325,
+        371
+      ],
+      "altitude": 206
+    },
+    {
+      "time": 15,
+      "position": [
+        358,
+        98
+      ],
+      "altitude": 201
+    },
+    {
+      "time": 16,
+      "position": [
+        277,
+        312
+      ],
+      "altitude": 232
+    },
+    {
+      "time": 19,
+      "position": [
+        379,
+        391
+      ],
+      "altitude": 329
+    },
+    {
+      "time": 23,
+      "position": [
+        212,
+        169
+      ],
+      "altitude": 358
+    },
+    {
+      "time": 33,
+      "position": [
+        295,
+        72
+      ],
+      "altitude": 386
+    },
+    {
+      "time": 34,
+      "position": [
+        313,
+        56
+      ],
+      "altitude": 366
+    },
+    {
+      "time": 37,
+      "position": [
+        355,
+        361
+      ],
+      "altitude": 306
+    },
+    {
+      "time": 38,
+      "position": [
+        350,
+        228
+      ],
+      "altitude": 221
+    },
+    {
+      "time": 40,
+      "position": [
+        51,
+        254
+      ],
+      "altitude": 243
+    },
+    {
+      "time": 47,
+      "position": [
+        188,
+        496
+      ],
+      "altitude": 315
+    },
+    {
+      "time": 50,
+      "position": [
+        428,
+        343
+      ],
+      "altitude": 294
+    },
+    {
+      "time": 55,
+      "position": [
+        434,
+        39
+      ],
+      "altitude": 289
+    }
+  ],
+  "drone36": [
+    {
+      "time": 0,
+      "position": [
+        456,
+        322
+      ],
+      "altitude": 202
+    },
+    {
+      "time": 10,
+      "position": [
+        100,
+        306
+      ],
+      "altitude": 348
+    },
+    {
+      "time": 12,
+      "position": [
+        215,
+        310
+      ],
+      "altitude": 240
+    },
+    {
+      "time": 19,
+      "position": [
+        302,
+        95
+      ],
+      "altitude": 394
+    },
+    {
+      "time": 30,
+      "position": [
+        453,
+        372
+      ],
+      "altitude": 264
+    },
+    {
+      "time": 33,
+      "position": [
+        59,
+        477
+      ],
+      "altitude": 365
+    },
+    {
+      "time": 34,
+      "position": [
+        394,
+        375
+      ],
+      "altitude": 233
+    },
+    {
+      "time": 41,
+      "position": [
+        1,
+        130
+      ],
+      "altitude": 327
+    },
+    {
+      "time": 42,
+      "position": [
+        271,
+        85
+      ],
+      "altitude": 387
+    },
+    {
+      "time": 57,
+      "position": [
+        112,
+        317
+      ],
+      "altitude": 222
+    },
+    {
+      "time": 58,
+      "position": [
+        471,
+        176
+      ],
+      "altitude": 301
+    },
+    {
+      "time": 59,
+      "position": [
+        147,
+        494
+      ],
+      "altitude": 358
+    }
+  ],
+  "drone37": [
+    {
+      "time": 0,
+      "position": [
+        165,
+        87
+      ],
+      "altitude": 232
+    },
+    {
+      "time": 6,
+      "position": [
+        403,
+        223
+      ],
+      "altitude": 307
+    },
+    {
+      "time": 7,
+      "position": [
+        32,
+        150
+      ],
+      "altitude": 371
+    },
+    {
+      "time": 19,
+      "position": [
+        349,
+        52
+      ],
+      "altitude": 218
+    },
+    {
+      "time": 22,
+      "position": [
+        486,
+        468
+      ],
+      "altitude": 290
+    },
+    {
+      "time": 23,
+      "position": [
+        35,
+        311
+      ],
+      "altitude": 289
+    },
+    {
+      "time": 24,
+      "position": [
+        367,
+        307
+      ],
+      "altitude": 343
+    },
+    {
+      "time": 26,
+      "position": [
+        176,
+        431
+      ],
+      "altitude": 292
+    },
+    {
+      "time": 27,
+      "position": [
+        84,
+        18
+      ],
+      "altitude": 230
+    },
+    {
+      "time": 52,
+      "position": [
+        476,
+        454
+      ],
+      "altitude": 243
+    },
+    {
+      "time": 57,
+      "position": [
+        224,
+        248
+      ],
+      "altitude": 340
+    }
+  ],
+  "drone38": [
+    {
+      "time": 0,
+      "position": [
+        24,
+        163
+      ],
+      "altitude": 203
+    },
+    {
+      "time": 16,
+      "position": [
+        374,
+        35
+      ],
+      "altitude": 354
+    },
+    {
+      "time": 20,
+      "position": [
+        355,
+        306
+      ],
+      "altitude": 302
+    },
+    {
+      "time": 23,
+      "position": [
+        117,
+        123
+      ],
+      "altitude": 342
+    },
+    {
+      "time": 39,
+      "position": [
+        217,
+        305
+      ],
+      "altitude": 304
+    },
+    {
+      "time": 42,
+      "position": [
+        330,
+        264
+      ],
+      "altitude": 244
+    },
+    {
+      "time": 45,
+      "position": [
+        28,
+        367
+      ],
+      "altitude": 244
+    },
+    {
+      "time": 48,
+      "position": [
+        226,
+        434
+      ],
+      "altitude": 202
+    },
+    {
+      "time": 51,
+      "position": [
+        258,
+        7
+      ],
+      "altitude": 220
+    },
+    {
+      "time": 52,
+      "position": [
+        328,
+        243
+      ],
+      "altitude": 277
+    },
+    {
+      "time": 57,
+      "position": [
+        293,
+        302
+      ],
+      "altitude": 271
+    },
+    {
+      "time": 59,
+      "position": [
+        492,
+        81
+      ],
+      "altitude": 231
+    }
+  ],
+  "drone39": [
+    {
+      "time": 0,
+      "position": [
+        496,
+        36
+      ],
+      "altitude": 369
+    },
+    {
+      "time": 29,
+      "position": [
+        381,
+        49
+      ],
+      "altitude": 350
+    },
+    {
+      "time": 31,
+      "position": [
+        57,
+        277
+      ],
+      "altitude": 299
+    },
+    {
+      "time": 32,
+      "position": [
+        398,
+        425
+      ],
+      "altitude": 342
+    },
+    {
+      "time": 34,
+      "position": [
+        129,
+        235
+      ],
+      "altitude": 346
+    },
+    {
+      "time": 43,
+      "position": [
+        88,
+        115
+      ],
+      "altitude": 206
+    },
+    {
+      "time": 53,
+      "position": [
+        280,
+        266
+      ],
+      "altitude": 305
+    }
+  ],
+  "drone40": [
+    {
+      "time": 0,
+      "position": [
+        383,
+        495
+      ],
+      "altitude": 387
+    },
+    {
+      "time": 6,
+      "position": [
+        419,
+        245
+      ],
+      "altitude": 270
+    },
+    {
+      "time": 12,
+      "position": [
+        399,
+        444
+      ],
+      "altitude": 396
+    },
+    {
+      "time": 25,
+      "position": [
+        192,
+        467
+      ],
+      "altitude": 257
+    },
+    {
+      "time": 27,
+      "position": [
+        261,
+        463
+      ],
+      "altitude": 372
+    },
+    {
+      "time": 37,
+      "position": [
+        265,
+        117
+      ],
+      "altitude": 288
+    },
+    {
+      "time": 58,
+      "position": [
+        251,
+        301
+      ],
+      "altitude": 373
+    },
+    {
+      "time": 60,
+      "position": [
+        197,
+        175
+      ],
+      "altitude": 350
+    }
+  ],
+  "drone41": [
+    {
+      "time": 0,
+      "position": [
+        311,
+        50
+      ],
+      "altitude": 274
+    },
+    {
+      "time": 13,
+      "position": [
+        239,
+        411
+      ],
+      "altitude": 298
+    },
+    {
+      "time": 14,
+      "position": [
+        417,
+        267
+      ],
+      "altitude": 299
+    },
+    {
+      "time": 17,
+      "position": [
+        110,
+        364
+      ],
+      "altitude": 370
+    },
+    {
+      "time": 23,
+      "position": [
+        287,
+        96
+      ],
+      "altitude": 384
+    },
+    {
+      "time": 31,
+      "position": [
+        442,
+        60
+      ],
+      "altitude": 400
+    },
+    {
+      "time": 37,
+      "position": [
+        236,
+        286
+      ],
+      "altitude": 219
+    },
+    {
+      "time": 44,
+      "position": [
+        189,
+        146
+      ],
+      "altitude": 304
+    },
+    {
+      "time": 48,
+      "position": [
+        373,
+        412
+      ],
+      "altitude": 265
+    },
+    {
+      "time": 52,
+      "position": [
+        453,
+        489
+      ],
+      "altitude": 358
+    },
+    {
+      "time": 55,
+      "position": [
+        191,
+        373
+      ],
+      "altitude": 244
+    }
+  ],
+  "drone42": [
+    {
+      "time": 0,
+      "position": [
+        295,
+        424
+      ],
+      "altitude": 352
+    },
+    {
+      "time": 7,
+      "position": [
+        329,
+        453
+      ],
+      "altitude": 333
+    },
+    {
+      "time": 10,
+      "position": [
+        444,
+        214
+      ],
+      "altitude": 297
+    },
+    {
+      "time": 22,
+      "position": [
+        17,
+        1
+      ],
+      "altitude": 289
+    },
+    {
+      "time": 31,
+      "position": [
+        276,
+        125
+      ],
+      "altitude": 288
+    },
+    {
+      "time": 45,
+      "position": [
+        80,
+        496
+      ],
+      "altitude": 306
+    }
+  ],
+  "drone43": [
+    {
+      "time": 0,
+      "position": [
+        446,
+        332
+      ],
+      "altitude": 370
+    },
+    {
+      "time": 7,
+      "position": [
+        423,
+        185
+      ],
+      "altitude": 292
+    },
+    {
+      "time": 8,
+      "position": [
+        205,
+        179
+      ],
+      "altitude": 307
+    },
+    {
+      "time": 11,
+      "position": [
+        429,
+        286
+      ],
+      "altitude": 225
+    },
+    {
+      "time": 18,
+      "position": [
+        12,
+        396
+      ],
+      "altitude": 375
+    },
+    {
+      "time": 19,
+      "position": [
+        83,
+        297
+      ],
+      "altitude": 254
+    },
+    {
+      "time": 22,
+      "position": [
+        308,
+        403
+      ],
+      "altitude": 378
+    },
+    {
+      "time": 30,
+      "position": [
+        254,
+        179
+      ],
+      "altitude": 219
+    },
+    {
+      "time": 33,
+      "position": [
+        411,
+        370
+      ],
+      "altitude": 277
+    },
+    {
+      "time": 35,
+      "position": [
+        22,
+        248
+      ],
+      "altitude": 331
+    },
+    {
+      "time": 39,
+      "position": [
+        455,
+        42
+      ],
+      "altitude": 200
+    },
+    {
+      "time": 42,
+      "position": [
+        332,
+        347
+      ],
+      "altitude": 226
+    },
+    {
+      "time": 46,
+      "position": [
+        116,
+        74
+      ],
+      "altitude": 298
+    },
+    {
+      "time": 48,
+      "position": [
+        82,
+        16
+      ],
+      "altitude": 397
+    },
+    {
+      "time": 56,
+      "position": [
+        397,
+        391
+      ],
+      "altitude": 318
+    },
+    {
+      "time": 58,
+      "position": [
+        161,
+        273
+      ],
+      "altitude": 306
+    }
+  ],
+  "drone44": [
+    {
+      "time": 0,
+      "position": [
+        419,
+        184
+      ],
+      "altitude": 276
+    },
+    {
+      "time": 7,
+      "position": [
+        202,
+        407
+      ],
+      "altitude": 392
+    },
+    {
+      "time": 28,
+      "position": [
+        227,
+        134
+      ],
+      "altitude": 382
+    },
+    {
+      "time": 35,
+      "position": [
+        316,
+        49
+      ],
+      "altitude": 335
+    },
+    {
+      "time": 40,
+      "position": [
+        214,
+        267
+      ],
+      "altitude": 239
+    },
+    {
+      "time": 50,
+      "position": [
+        204,
+        93
+      ],
+      "altitude": 282
+    }
+  ],
+  "drone45": [
+    {
+      "time": 0,
+      "position": [
+        412,
+        477
+      ],
+      "altitude": 313
+    },
+    {
+      "time": 15,
+      "position": [
+        386,
+        466
+      ],
+      "altitude": 222
+    },
+    {
+      "time": 16,
+      "position": [
+        285,
+        440
+      ],
+      "altitude": 281
+    },
+    {
+      "time": 27,
+      "position": [
+        169,
+        211
+      ],
+      "altitude": 250
+    },
+    {
+      "time": 28,
+      "position": [
+        320,
+        274
+      ],
+      "altitude": 241
+    },
+    {
+      "time": 32,
+      "position": [
+        343,
+        34
+      ],
+      "altitude": 241
+    },
+    {
+      "time": 40,
+      "position": [
+        119,
+        170
+      ],
+      "altitude": 257
+    },
+    {
+      "time": 44,
+      "position": [
+        468,
+        119
+      ],
+      "altitude": 373
+    },
+    {
+      "time": 57,
+      "position": [
+        297,
+        300
+      ],
+      "altitude": 238
+    },
+    {
+      "time": 60,
+      "position": [
+        336,
+        427
+      ],
+      "altitude": 391
+    }
+  ],
+  "drone46": [
+    {
+      "time": 0,
+      "position": [
+        85,
+        127
+      ],
+      "altitude": 215
+    },
+    {
+      "time": 18,
+      "position": [
+        284,
+        28
+      ],
+      "altitude": 231
+    },
+    {
+      "time": 50,
+      "position": [
+        456,
+        280
+      ],
+      "altitude": 287
+    },
+    {
+      "time": 54,
+      "position": [
+        118,
+        14
+      ],
+      "altitude": 273
+    }
+  ],
+  "drone47": [
+    {
+      "time": 0,
+      "position": [
+        42,
+        273
+      ],
+      "altitude": 353
+    },
+    {
+      "time": 10,
+      "position": [
+        252,
+        268
+      ],
+      "altitude": 365
+    },
+    {
+      "time": 16,
+      "position": [
+        220,
+        138
+      ],
+      "altitude": 221
+    },
+    {
+      "time": 17,
+      "position": [
+        395,
+        134
+      ],
+      "altitude": 349
+    },
+    {
+      "time": 18,
+      "position": [
+        378,
+        398
+      ],
+      "altitude": 291
+    },
+    {
+      "time": 20,
+      "position": [
+        334,
+        204
+      ],
+      "altitude": 262
+    },
+    {
+      "time": 22,
+      "position": [
+        342,
+        391
+      ],
+      "altitude": 358
+    },
+    {
+      "time": 30,
+      "position": [
+        63,
+        79
+      ],
+      "altitude": 345
+    },
+    {
+      "time": 43,
+      "position": [
+        427,
+        382
+      ],
+      "altitude": 332
+    },
+    {
+      "time": 47,
+      "position": [
+        260,
+        426
+      ],
+      "altitude": 396
+    },
+    {
+      "time": 53,
+      "position": [
+        357,
+        139
+      ],
+      "altitude": 363
+    }
+  ],
+  "drone48": [
+    {
+      "time": 0,
+      "position": [
+        478,
+        298
+      ],
+      "altitude": 221
+    },
+    {
+      "time": 16,
+      "position": [
+        211,
+        292
+      ],
+      "altitude": 298
+    },
+    {
+      "time": 29,
+      "position": [
+        319,
+        479
+      ],
+      "altitude": 218
+    },
+    {
+      "time": 35,
+      "position": [
+        406,
+        259
+      ],
+      "altitude": 303
+    },
+    {
+      "time": 36,
+      "position": [
+        146,
+        209
+      ],
+      "altitude": 392
+    },
+    {
+      "time": 40,
+      "position": [
+        205,
+        98
+      ],
+      "altitude": 315
+    },
+    {
+      "time": 50,
+      "position": [
+        402,
+        48
+      ],
+      "altitude": 281
+    },
+    {
+      "time": 53,
+      "position": [
+        326,
+        316
+      ],
+      "altitude": 400
+    }
+  ],
+  "drone49": [
+    {
+      "time": 0,
+      "position": [
+        219,
+        491
+      ],
+      "altitude": 244
+    },
+    {
+      "time": 6,
+      "position": [
+        70,
+        387
+      ],
+      "altitude": 343
+    },
+    {
+      "time": 9,
+      "position": [
+        481,
+        387
+      ],
+      "altitude": 366
+    },
+    {
+      "time": 11,
+      "position": [
+        223,
+        143
+      ],
+      "altitude": 336
+    },
+    {
+      "time": 14,
+      "position": [
+        372,
+        348
+      ],
+      "altitude": 281
+    },
+    {
+      "time": 15,
+      "position": [
+        441,
+        249
+      ],
+      "altitude": 338
+    },
+    {
+      "time": 18,
+      "position": [
+        281,
+        387
+      ],
+      "altitude": 351
+    },
+    {
+      "time": 22,
+      "position": [
+        446,
+        392
+      ],
+      "altitude": 299
+    },
+    {
+      "time": 34,
+      "position": [
+        377,
+        131
+      ],
+      "altitude": 287
+    },
+    {
+      "time": 36,
+      "position": [
+        170,
+        102
+      ],
+      "altitude": 206
+    },
+    {
+      "time": 38,
+      "position": [
+        477,
+        267
+      ],
+      "altitude": 384
+    },
+    {
+      "time": 46,
+      "position": [
+        272,
+        469
+      ],
+      "altitude": 339
+    },
+    {
+      "time": 47,
+      "position": [
+        91,
+        469
+      ],
+      "altitude": 221
+    },
+    {
+      "time": 53,
+      "position": [
+        97,
+        121
+      ],
+      "altitude": 300
+    },
+    {
+      "time": 57,
+      "position": [
+        291,
+        252
+      ],
+      "altitude": 278
+    },
+    {
+      "time": 60,
+      "position": [
+        43,
+        288
+      ],
+      "altitude": 268
+    }
+  ],
+  "drone50": [
+    {
+      "time": 0,
+      "position": [
+        401,
+        238
+      ],
+      "altitude": 344
+    },
+    {
+      "time": 13,
+      "position": [
+        5,
+        488
+      ],
+      "altitude": 232
+    },
+    {
+      "time": 14,
+      "position": [
+        110,
+        308
+      ],
+      "altitude": 340
+    },
+    {
+      "time": 15,
+      "position": [
+        422,
+        19
+      ],
+      "altitude": 378
+    },
+    {
+      "time": 22,
+      "position": [
+        323,
+        162
+      ],
+      "altitude": 244
+    },
+    {
+      "time": 23,
+      "position": [
+        467,
+        66
+      ],
+      "altitude": 355
+    },
+    {
+      "time": 25,
+      "position": [
+        241,
+        223
+      ],
+      "altitude": 209
+    },
+    {
+      "time": 27,
+      "position": [
+        68,
+        315
+      ],
+      "altitude": 332
+    },
+    {
+      "time": 28,
+      "position": [
+        249,
+        287
+      ],
+      "altitude": 275
+    },
+    {
+      "time": 35,
+      "position": [
+        474,
+        164
+      ],
+      "altitude": 249
+    },
+    {
+      "time": 41,
+      "position": [
+        180,
+        262
+      ],
+      "altitude": 330
+    },
+    {
+      "time": 46,
+      "position": [
+        246,
+        57
+      ],
+      "altitude": 277
+    },
+    {
+      "time": 50,
+      "position": [
+        88,
+        7
+      ],
+      "altitude": 228
+    },
+    {
+      "time": 52,
+      "position": [
+        426,
+        309
+      ],
+      "altitude": 264
+    },
+    {
+      "time": 55,
+      "position": [
+        465,
+        433
+      ],
+      "altitude": 337
+    },
+    {
+      "time": 58,
+      "position": [
+        97,
+        289
+      ],
+      "altitude": 378
+    }
+  ],
+  "drone51": [
+    {
+      "time": 0,
+      "position": [
+        2,
+        123
+      ],
+      "altitude": 284
+    },
+    {
+      "time": 12,
+      "position": [
+        454,
+        62
+      ],
+      "altitude": 390
+    },
+    {
+      "time": 13,
+      "position": [
+        60,
+        207
+      ],
+      "altitude": 234
+    },
+    {
+      "time": 15,
+      "position": [
+        94,
+        74
+      ],
+      "altitude": 333
+    },
+    {
+      "time": 20,
+      "position": [
+        303,
+        250
+      ],
+      "altitude": 234
+    },
+    {
+      "time": 21,
+      "position": [
+        69,
+        427
+      ],
+      "altitude": 216
+    },
+    {
+      "time": 23,
+      "position": [
+        24,
+        200
+      ],
+      "altitude": 337
+    },
+    {
+      "time": 28,
+      "position": [
+        32,
+        250
+      ],
+      "altitude": 306
+    },
+    {
+      "time": 39,
+      "position": [
+        378,
+        78
+      ],
+      "altitude": 298
+    },
+    {
+      "time": 42,
+      "position": [
+        157,
+        223
+      ],
+      "altitude": 304
+    },
+    {
+      "time": 44,
+      "position": [
+        34,
+        211
+      ],
+      "altitude": 261
+    },
+    {
+      "time": 48,
+      "position": [
+        484,
+        321
+      ],
+      "altitude": 387
+    },
+    {
+      "time": 49,
+      "position": [
+        31,
+        178
+      ],
+      "altitude": 328
+    },
+    {
+      "time": 57,
+      "position": [
+        478,
+        479
+      ],
+      "altitude": 279
+    }
+  ],
+  "drone52": [
+    {
+      "time": 0,
+      "position": [
+        27,
+        251
+      ],
+      "altitude": 326
+    },
+    {
+      "time": 22,
+      "position": [
+        49,
+        110
+      ],
+      "altitude": 246
+    },
+    {
+      "time": 42,
+      "position": [
+        430,
+        124
+      ],
+      "altitude": 246
+    },
+    {
+      "time": 46,
+      "position": [
+        317,
+        405
+      ],
+      "altitude": 228
+    },
+    {
+      "time": 52,
+      "position": [
+        436,
+        303
+      ],
+      "altitude": 381
+    }
+  ],
+  "drone53": [
+    {
+      "time": 0,
+      "position": [
+        183,
+        220
+      ],
+      "altitude": 370
+    },
+    {
+      "time": 15,
+      "position": [
+        481,
+        75
+      ],
+      "altitude": 379
+    },
+    {
+      "time": 17,
+      "position": [
+        99,
+        88
+      ],
+      "altitude": 282
+    },
+    {
+      "time": 19,
+      "position": [
+        66,
+        94
+      ],
+      "altitude": 304
+    },
+    {
+      "time": 28,
+      "position": [
+        33,
+        275
+      ],
+      "altitude": 238
+    },
+    {
+      "time": 29,
+      "position": [
+        407,
+        226
+      ],
+      "altitude": 302
+    },
+    {
+      "time": 31,
+      "position": [
+        96,
+        352
+      ],
+      "altitude": 389
+    },
+    {
+      "time": 33,
+      "position": [
+        472,
+        16
+      ],
+      "altitude": 218
+    },
+    {
+      "time": 35,
+      "position": [
+        268,
+        471
+      ],
+      "altitude": 356
+    },
+    {
+      "time": 36,
+      "position": [
+        460,
+        31
+      ],
+      "altitude": 250
+    },
+    {
+      "time": 45,
+      "position": [
+        365,
+        88
+      ],
+      "altitude": 273
+    },
+    {
+      "time": 48,
+      "position": [
+        303,
+        235
+      ],
+      "altitude": 398
+    },
+    {
+      "time": 50,
+      "position": [
+        50,
+        285
+      ],
+      "altitude": 274
+    },
+    {
+      "time": 55,
+      "position": [
+        412,
+        254
+      ],
+      "altitude": 285
+    },
+    {
+      "time": 58,
+      "position": [
+        324,
+        148
+      ],
+      "altitude": 338
+    }
+  ],
+  "drone54": [
+    {
+      "time": 0,
+      "position": [
+        158,
+        372
+      ],
+      "altitude": 262
+    },
+    {
+      "time": 10,
+      "position": [
+        1,
+        449
+      ],
+      "altitude": 359
+    },
+    {
+      "time": 11,
+      "position": [
+        296,
+        320
+      ],
+      "altitude": 249
+    },
+    {
+      "time": 14,
+      "position": [
+        218,
+        398
+      ],
+      "altitude": 207
+    },
+    {
+      "time": 18,
+      "position": [
+        25,
+        462
+      ],
+      "altitude": 209
+    },
+    {
+      "time": 29,
+      "position": [
+        314,
+        313
+      ],
+      "altitude": 209
+    },
+    {
+      "time": 30,
+      "position": [
+        34,
+        486
+      ],
+      "altitude": 241
+    },
+    {
+      "time": 50,
+      "position": [
+        414,
+        208
+      ],
+      "altitude": 287
+    },
+    {
+      "time": 57,
+      "position": [
+        245,
+        273
+      ],
+      "altitude": 312
+    }
+  ],
+  "drone55": [
+    {
+      "time": 0,
+      "position": [
+        456,
+        11
+      ],
+      "altitude": 216
+    },
+    {
+      "time": 5,
+      "position": [
+        375,
+        151
+      ],
+      "altitude": 318
+    },
+    {
+      "time": 7,
+      "position": [
+        26,
+        464
+      ],
+      "altitude": 215
+    },
+    {
+      "time": 8,
+      "position": [
+        172,
+        182
+      ],
+      "altitude": 284
+    },
+    {
+      "time": 9,
+      "position": [
+        440,
+        465
+      ],
+      "altitude": 348
+    },
+    {
+      "time": 13,
+      "position": [
+        322,
+        425
+      ],
+      "altitude": 262
+    },
+    {
+      "time": 19,
+      "position": [
+        212,
+        184
+      ],
+      "altitude": 357
+    },
+    {
+      "time": 21,
+      "position": [
+        408,
+        226
+      ],
+      "altitude": 394
+    },
+    {
+      "time": 22,
+      "position": [
+        270,
+        135
+      ],
+      "altitude": 350
+    },
+    {
+      "time": 34,
+      "position": [
+        20,
+        88
+      ],
+      "altitude": 314
+    },
+    {
+      "time": 37,
+      "position": [
+        158,
+        140
+      ],
+      "altitude": 210
+    },
+    {
+      "time": 51,
+      "position": [
+        272,
+        118
+      ],
+      "altitude": 394
+    }
+  ],
+  "drone56": [
+    {
+      "time": 0,
+      "position": [
+        226,
+        52
+      ],
+      "altitude": 374
+    },
+    {
+      "time": 5,
+      "position": [
+        38,
+        472
+      ],
+      "altitude": 327
+    },
+    {
+      "time": 11,
+      "position": [
+        387,
+        386
+      ],
+      "altitude": 219
+    },
+    {
+      "time": 12,
+      "position": [
+        498,
+        365
+      ],
+      "altitude": 367
+    },
+    {
+      "time": 14,
+      "position": [
+        103,
+        498
+      ],
+      "altitude": 339
+    },
+    {
+      "time": 17,
+      "position": [
+        419,
+        378
+      ],
+      "altitude": 345
+    },
+    {
+      "time": 21,
+      "position": [
+        23,
+        315
+      ],
+      "altitude": 233
+    },
+    {
+      "time": 34,
+      "position": [
+        223,
+        353
+      ],
+      "altitude": 313
+    },
+    {
+      "time": 42,
+      "position": [
+        252,
+        407
+      ],
+      "altitude": 387
+    },
+    {
+      "time": 43,
+      "position": [
+        219,
+        195
+      ],
+      "altitude": 336
+    },
+    {
+      "time": 47,
+      "position": [
+        363,
+        5
+      ],
+      "altitude": 339
+    },
+    {
+      "time": 50,
+      "position": [
+        389,
+        221
+      ],
+      "altitude": 306
+    },
+    {
+      "time": 52,
+      "position": [
+        125,
+        200
+      ],
+      "altitude": 332
+    }
+  ],
+  "drone57": [
+    {
+      "time": 0,
+      "position": [
+        357,
+        313
+      ],
+      "altitude": 251
+    },
+    {
+      "time": 32,
+      "position": [
+        500,
+        148
+      ],
+      "altitude": 384
+    },
+    {
+      "time": 34,
+      "position": [
+        242,
+        227
+      ],
+      "altitude": 335
+    },
+    {
+      "time": 36,
+      "position": [
+        207,
+        437
+      ],
+      "altitude": 256
+    },
+    {
+      "time": 45,
+      "position": [
+        48,
+        314
+      ],
+      "altitude": 383
+    },
+    {
+      "time": 57,
+      "position": [
+        79,
+        470
+      ],
+      "altitude": 375
+    },
+    {
+      "time": 60,
+      "position": [
+        133,
+        207
+      ],
+      "altitude": 238
+    }
+  ],
+  "drone58": [
+    {
+      "time": 0,
+      "position": [
+        37,
+        352
+      ],
+      "altitude": 233
+    },
+    {
+      "time": 6,
+      "position": [
+        427,
+        109
+      ],
+      "altitude": 271
+    },
+    {
+      "time": 10,
+      "position": [
+        172,
+        359
+      ],
+      "altitude": 366
+    },
+    {
+      "time": 20,
+      "position": [
+        476,
+        457
+      ],
+      "altitude": 267
+    },
+    {
+      "time": 32,
+      "position": [
+        139,
+        34
+      ],
+      "altitude": 383
+    },
+    {
+      "time": 34,
+      "position": [
+        468,
+        119
+      ],
+      "altitude": 259
+    },
+    {
+      "time": 45,
+      "position": [
+        232,
+        419
+      ],
+      "altitude": 264
+    }
+  ],
+  "drone59": [
+    {
+      "time": 0,
+      "position": [
+        335,
+        467
+      ],
+      "altitude": 284
+    },
+    {
+      "time": 18,
+      "position": [
+        374,
+        454
+      ],
+      "altitude": 343
+    },
+    {
+      "time": 23,
+      "position": [
+        120,
+        286
+      ],
+      "altitude": 294
+    },
+    {
+      "time": 34,
+      "position": [
+        123,
+        58
+      ],
+      "altitude": 274
+    },
+    {
+      "time": 54,
+      "position": [
+        342,
+        223
+      ],
+      "altitude": 364
+    }
+  ],
+  "drone60": [
+    {
+      "time": 0,
+      "position": [
+        456,
+        284
+      ],
+      "altitude": 326
+    },
+    {
+      "time": 5,
+      "position": [
+        90,
+        470
+      ],
+      "altitude": 328
+    },
+    {
+      "time": 23,
+      "position": [
+        312,
+        159
+      ],
+      "altitude": 207
+    },
+    {
+      "time": 28,
+      "position": [
+        154,
+        115
+      ],
+      "altitude": 328
+    },
+    {
+      "time": 36,
+      "position": [
+        229,
+        188
+      ],
+      "altitude": 338
+    },
+    {
+      "time": 45,
+      "position": [
+        283,
+        226
+      ],
+      "altitude": 214
+    },
+    {
+      "time": 46,
+      "position": [
+        304,
+        223
+      ],
+      "altitude": 335
+    },
+    {
+      "time": 48,
+      "position": [
+        431,
+        252
+      ],
+      "altitude": 306
+    }
+  ],
+  "drone61": [
+    {
+      "time": 0,
+      "position": [
+        259,
+        183
+      ],
+      "altitude": 207
+    },
+    {
+      "time": 8,
+      "position": [
+        86,
+        107
+      ],
+      "altitude": 220
+    },
+    {
+      "time": 12,
+      "position": [
+        476,
+        116
+      ],
+      "altitude": 223
+    },
+    {
+      "time": 22,
+      "position": [
+        13,
+        109
+      ],
+      "altitude": 372
+    },
+    {
+      "time": 25,
+      "position": [
+        133,
+        61
+      ],
+      "altitude": 236
+    },
+    {
+      "time": 27,
+      "position": [
+        257,
+        399
+      ],
+      "altitude": 359
+    },
+    {
+      "time": 33,
+      "position": [
+        390,
+        372
+      ],
+      "altitude": 385
+    },
+    {
+      "time": 36,
+      "position": [
+        211,
+        198
+      ],
+      "altitude": 303
+    },
+    {
+      "time": 41,
+      "position": [
+        36,
+        318
+      ],
+      "altitude": 286
+    },
+    {
+      "time": 48,
+      "position": [
+        225,
+        487
+      ],
+      "altitude": 380
+    },
+    {
+      "time": 54,
+      "position": [
+        145,
+        160
+      ],
+      "altitude": 258
+    }
+  ],
+  "drone62": [
+    {
+      "time": 0,
+      "position": [
+        88,
+        71
+      ],
+      "altitude": 369
+    },
+    {
+      "time": 15,
+      "position": [
+        464,
+        468
+      ],
+      "altitude": 336
+    },
+    {
+      "time": 16,
+      "position": [
+        427,
+        203
+      ],
+      "altitude": 326
+    },
+    {
+      "time": 21,
+      "position": [
+        191,
+        103
+      ],
+      "altitude": 321
+    },
+    {
+      "time": 38,
+      "position": [
+        186,
+        86
+      ],
+      "altitude": 215
+    },
+    {
+      "time": 40,
+      "position": [
+        231,
+        147
+      ],
+      "altitude": 367
+    },
+    {
+      "time": 43,
+      "position": [
+        209,
+        366
+      ],
+      "altitude": 246
+    },
+    {
+      "time": 44,
+      "position": [
+        108,
+        94
+      ],
+      "altitude": 239
+    },
+    {
+      "time": 49,
+      "position": [
+        410,
+        451
+      ],
+      "altitude": 278
+    },
+    {
+      "time": 56,
+      "position": [
+        275,
+        82
+      ],
+      "altitude": 396
+    },
+    {
+      "time": 58,
+      "position": [
+        41,
+        459
+      ],
+      "altitude": 213
+    }
+  ],
+  "drone63": [
+    {
+      "time": 0,
+      "position": [
+        392,
+        314
+      ],
+      "altitude": 349
+    },
+    {
+      "time": 12,
+      "position": [
+        487,
+        113
+      ],
+      "altitude": 301
+    },
+    {
+      "time": 17,
+      "position": [
+        473,
+        289
+      ],
+      "altitude": 280
+    },
+    {
+      "time": 41,
+      "position": [
+        278,
+        146
+      ],
+      "altitude": 206
+    }
+  ],
+  "drone64": [
+    {
+      "time": 0,
+      "position": [
+        453,
+        84
+      ],
+      "altitude": 367
+    },
+    {
+      "time": 10,
+      "position": [
+        44,
+        372
+      ],
+      "altitude": 289
+    },
+    {
+      "time": 40,
+      "position": [
+        410,
+        469
+      ],
+      "altitude": 389
+    },
+    {
+      "time": 48,
+      "position": [
+        255,
+        178
+      ],
+      "altitude": 252
+    }
+  ],
+  "drone65": [
+    {
+      "time": 0,
+      "position": [
+        477,
+        9
+      ],
+      "altitude": 378
+    },
+    {
+      "time": 8,
+      "position": [
+        391,
+        500
+      ],
+      "altitude": 357
+    },
+    {
+      "time": 13,
+      "position": [
+        51,
+        127
+      ],
+      "altitude": 309
+    },
+    {
+      "time": 16,
+      "position": [
+        42,
+        449
+      ],
+      "altitude": 336
+    },
+    {
+      "time": 20,
+      "position": [
+        277,
+        312
+      ],
+      "altitude": 212
+    },
+    {
+      "time": 26,
+      "position": [
+        347,
+        100
+      ],
+      "altitude": 213
+    },
+    {
+      "time": 39,
+      "position": [
+        27,
+        50
+      ],
+      "altitude": 335
+    },
+    {
+      "time": 43,
+      "position": [
+        126,
+        355
+      ],
+      "altitude": 399
+    },
+    {
+      "time": 47,
+      "position": [
+        58,
+        373
+      ],
+      "altitude": 347
+    },
+    {
+      "time": 49,
+      "position": [
+        32,
+        445
+      ],
+      "altitude": 213
+    },
+    {
+      "time": 59,
+      "position": [
+        15,
+        424
+      ],
+      "altitude": 354
+    }
+  ],
+  "drone66": [
+    {
+      "time": 0,
+      "position": [
+        224,
+        368
+      ],
+      "altitude": 231
+    },
+    {
+      "time": 9,
+      "position": [
+        244,
+        454
+      ],
+      "altitude": 229
+    },
+    {
+      "time": 12,
+      "position": [
+        147,
+        401
+      ],
+      "altitude": 364
+    },
+    {
+      "time": 13,
+      "position": [
+        313,
+        286
+      ],
+      "altitude": 285
+    },
+    {
+      "time": 24,
+      "position": [
+        305,
+        5
+      ],
+      "altitude": 312
+    }
+  ],
+  "drone67": [
+    {
+      "time": 0,
+      "position": [
+        79,
+        348
+      ],
+      "altitude": 300
+    },
+    {
+      "time": 11,
+      "position": [
+        465,
+        174
+      ],
+      "altitude": 321
+    },
+    {
+      "time": 13,
+      "position": [
+        421,
+        497
+      ],
+      "altitude": 318
+    },
+    {
+      "time": 15,
+      "position": [
+        444,
+        17
+      ],
+      "altitude": 274
+    },
+    {
+      "time": 24,
+      "position": [
+        46,
+        206
+      ],
+      "altitude": 258
+    },
+    {
+      "time": 28,
+      "position": [
+        200,
+        468
+      ],
+      "altitude": 370
+    },
+    {
+      "time": 55,
+      "position": [
+        278,
+        487
+      ],
+      "altitude": 282
+    },
+    {
+      "time": 57,
+      "position": [
+        124,
+        316
+      ],
+      "altitude": 264
+    }
+  ],
+  "drone68": [
+    {
+      "time": 0,
+      "position": [
+        32,
+        132
+      ],
+      "altitude": 326
+    },
+    {
+      "time": 9,
+      "position": [
+        416,
+        52
+      ],
+      "altitude": 350
+    },
+    {
+      "time": 14,
+      "position": [
+        240,
+        366
+      ],
+      "altitude": 282
+    },
+    {
+      "time": 20,
+      "position": [
+        417,
+        350
+      ],
+      "altitude": 316
+    },
+    {
+      "time": 37,
+      "position": [
+        75,
+        462
+      ],
+      "altitude": 373
+    },
+    {
+      "time": 42,
+      "position": [
+        498,
+        492
+      ],
+      "altitude": 358
+    },
+    {
+      "time": 45,
+      "position": [
+        126,
+        386
+      ],
+      "altitude": 399
+    },
+    {
+      "time": 47,
+      "position": [
+        36,
+        98
+      ],
+      "altitude": 207
+    },
+    {
+      "time": 54,
+      "position": [
+        0,
+        218
+      ],
+      "altitude": 206
+    }
+  ],
+  "drone69": [
+    {
+      "time": 0,
+      "position": [
+        60,
+        84
+      ],
+      "altitude": 368
+    },
+    {
+      "time": 7,
+      "position": [
+        240,
+        163
+      ],
+      "altitude": 389
+    },
+    {
+      "time": 19,
+      "position": [
+        455,
+        262
+      ],
+      "altitude": 366
+    },
+    {
+      "time": 20,
+      "position": [
+        486,
+        419
+      ],
+      "altitude": 310
+    },
+    {
+      "time": 37,
+      "position": [
+        156,
+        275
+      ],
+      "altitude": 268
+    },
+    {
+      "time": 46,
+      "position": [
+        86,
+        91
+      ],
+      "altitude": 283
+    },
+    {
+      "time": 47,
+      "position": [
+        56,
+        297
+      ],
+      "altitude": 275
+    },
+    {
+      "time": 57,
+      "position": [
+        211,
+        34
+      ],
+      "altitude": 248
+    }
+  ],
+  "drone70": [
+    {
+      "time": 0,
+      "position": [
+        140,
+        333
+      ],
+      "altitude": 314
+    },
+    {
+      "time": 7,
+      "position": [
+        490,
+        94
+      ],
+      "altitude": 220
+    },
+    {
+      "time": 10,
+      "position": [
+        39,
+        193
+      ],
+      "altitude": 363
+    },
+    {
+      "time": 16,
+      "position": [
+        393,
+        341
+      ],
+      "altitude": 271
+    },
+    {
+      "time": 17,
+      "position": [
+        281,
+        77
+      ],
+      "altitude": 222
+    },
+    {
+      "time": 18,
+      "position": [
+        147,
+        115
+      ],
+      "altitude": 246
+    },
+    {
+      "time": 24,
+      "position": [
+        218,
+        425
+      ],
+      "altitude": 277
+    },
+    {
+      "time": 26,
+      "position": [
+        264,
+        34
+      ],
+      "altitude": 268
+    },
+    {
+      "time": 32,
+      "position": [
+        393,
+        199
+      ],
+      "altitude": 323
+    },
+    {
+      "time": 44,
+      "position": [
+        460,
+        188
+      ],
+      "altitude": 384
+    },
+    {
+      "time": 46,
+      "position": [
+        51,
+        208
+      ],
+      "altitude": 363
+    },
+    {
+      "time": 50,
+      "position": [
+        329,
+        416
+      ],
+      "altitude": 214
+    }
+  ],
+  "drone71": [
+    {
+      "time": 0,
+      "position": [
+        191,
+        186
+      ],
+      "altitude": 317
+    },
+    {
+      "time": 15,
+      "position": [
+        115,
+        97
+      ],
+      "altitude": 254
+    },
+    {
+      "time": 16,
+      "position": [
+        118,
+        474
+      ],
+      "altitude": 304
+    },
+    {
+      "time": 20,
+      "position": [
+        22,
+        415
+      ],
+      "altitude": 212
+    },
+    {
+      "time": 30,
+      "position": [
+        59,
+        179
+      ],
+      "altitude": 391
+    },
+    {
+      "time": 35,
+      "position": [
+        213,
+        499
+      ],
+      "altitude": 200
+    },
+    {
+      "time": 36,
+      "position": [
+        269,
+        149
+      ],
+      "altitude": 390
+    },
+    {
+      "time": 38,
+      "position": [
+        481,
+        233
+      ],
+      "altitude": 383
+    },
+    {
+      "time": 39,
+      "position": [
+        374,
+        349
+      ],
+      "altitude": 357
+    },
+    {
+      "time": 42,
+      "position": [
+        406,
+        84
+      ],
+      "altitude": 360
+    },
+    {
+      "time": 46,
+      "position": [
+        163,
+        447
+      ],
+      "altitude": 227
+    },
+    {
+      "time": 52,
+      "position": [
+        187,
+        124
+      ],
+      "altitude": 258
+    },
+    {
+      "time": 60,
+      "position": [
+        28,
+        420
+      ],
+      "altitude": 393
+    }
+  ],
+  "drone72": [
+    {
+      "time": 0,
+      "position": [
+        401,
+        388
+      ],
+      "altitude": 348
+    },
+    {
+      "time": 6,
+      "position": [
+        226,
+        396
+      ],
+      "altitude": 378
+    },
+    {
+      "time": 14,
+      "position": [
+        324,
+        186
+      ],
+      "altitude": 388
+    },
+    {
+      "time": 21,
+      "position": [
+        499,
+        349
+      ],
+      "altitude": 220
+    },
+    {
+      "time": 39,
+      "position": [
+        399,
+        389
+      ],
+      "altitude": 345
+    },
+    {
+      "time": 46,
+      "position": [
+        151,
+        463
+      ],
+      "altitude": 329
+    },
+    {
+      "time": 54,
+      "position": [
+        267,
+        123
+      ],
+      "altitude": 381
+    },
+    {
+      "time": 55,
+      "position": [
+        376,
+        373
+      ],
+      "altitude": 223
+    }
+  ],
+  "drone73": [
+    {
+      "time": 0,
+      "position": [
+        351,
+        156
+      ],
+      "altitude": 395
+    },
+    {
+      "time": 6,
+      "position": [
+        102,
+        469
+      ],
+      "altitude": 356
+    },
+    {
+      "time": 14,
+      "position": [
+        273,
+        227
+      ],
+      "altitude": 292
+    },
+    {
+      "time": 18,
+      "position": [
+        320,
+        197
+      ],
+      "altitude": 287
+    },
+    {
+      "time": 21,
+      "position": [
+        3,
+        216
+      ],
+      "altitude": 262
+    },
+    {
+      "time": 22,
+      "position": [
+        492,
+        111
+      ],
+      "altitude": 331
+    },
+    {
+      "time": 24,
+      "position": [
+        281,
+        191
+      ],
+      "altitude": 379
+    },
+    {
+      "time": 29,
+      "position": [
+        477,
+        413
+      ],
+      "altitude": 302
+    },
+    {
+      "time": 39,
+      "position": [
+        351,
+        9
+      ],
+      "altitude": 292
+    },
+    {
+      "time": 40,
+      "position": [
+        166,
+        322
+      ],
+      "altitude": 323
+    },
+    {
+      "time": 43,
+      "position": [
+        248,
+        78
+      ],
+      "altitude": 358
+    },
+    {
+      "time": 46,
+      "position": [
+        387,
+        80
+      ],
+      "altitude": 211
+    },
+    {
+      "time": 55,
+      "position": [
+        385,
+        44
+      ],
+      "altitude": 340
+    }
+  ],
+  "drone74": [
+    {
+      "time": 0,
+      "position": [
+        359,
+        435
+      ],
+      "altitude": 319
+    },
+    {
+      "time": 10,
+      "position": [
+        14,
+        455
+      ],
+      "altitude": 218
+    },
+    {
+      "time": 16,
+      "position": [
+        229,
+        298
+      ],
+      "altitude": 216
+    },
+    {
+      "time": 24,
+      "position": [
+        31,
+        261
+      ],
+      "altitude": 213
+    },
+    {
+      "time": 26,
+      "position": [
+        284,
+        17
+      ],
+      "altitude": 278
+    },
+    {
+      "time": 28,
+      "position": [
+        452,
+        181
+      ],
+      "altitude": 221
+    },
+    {
+      "time": 29,
+      "position": [
+        71,
+        75
+      ],
+      "altitude": 263
+    },
+    {
+      "time": 39,
+      "position": [
+        106,
+        366
+      ],
+      "altitude": 261
+    },
+    {
+      "time": 44,
+      "position": [
+        111,
+        250
+      ],
+      "altitude": 344
+    },
+    {
+      "time": 54,
+      "position": [
+        432,
+        109
+      ],
+      "altitude": 203
+    }
+  ],
+  "drone75": [
+    {
+      "time": 0,
+      "position": [
+        284,
+        485
+      ],
+      "altitude": 348
+    },
+    {
+      "time": 6,
+      "position": [
+        22,
+        377
+      ],
+      "altitude": 367
+    },
+    {
+      "time": 11,
+      "position": [
+        374,
+        84
+      ],
+      "altitude": 211
+    },
+    {
+      "time": 13,
+      "position": [
+        50,
+        5
+      ],
+      "altitude": 248
+    },
+    {
+      "time": 18,
+      "position": [
+        335,
+        333
+      ],
+      "altitude": 339
+    },
+    {
+      "time": 20,
+      "position": [
+        17,
+        127
+      ],
+      "altitude": 312
+    },
+    {
+      "time": 23,
+      "position": [
+        158,
+        51
+      ],
+      "altitude": 216
+    },
+    {
+      "time": 33,
+      "position": [
+        277,
+        446
+      ],
+      "altitude": 274
+    },
+    {
+      "time": 34,
+      "position": [
+        142,
+        180
+      ],
+      "altitude": 233
+    },
+    {
+      "time": 39,
+      "position": [
+        489,
+        405
+      ],
+      "altitude": 352
+    },
+    {
+      "time": 42,
+      "position": [
+        342,
+        314
+      ],
+      "altitude": 372
+    },
+    {
+      "time": 43,
+      "position": [
+        118,
+        450
+      ],
+      "altitude": 362
+    },
+    {
+      "time": 46,
+      "position": [
+        430,
+        142
+      ],
+      "altitude": 232
+    },
+    {
+      "time": 48,
+      "position": [
+        96,
+        425
+      ],
+      "altitude": 385
+    },
+    {
+      "time": 50,
+      "position": [
+        344,
+        451
+      ],
+      "altitude": 242
+    },
+    {
+      "time": 60,
+      "position": [
+        428,
+        477
+      ],
+      "altitude": 337
+    }
+  ],
+  "drone76": [
+    {
+      "time": 0,
+      "position": [
+        30,
+        256
+      ],
+      "altitude": 271
+    },
+    {
+      "time": 5,
+      "position": [
+        297,
+        461
+      ],
+      "altitude": 235
+    },
+    {
+      "time": 6,
+      "position": [
+        346,
+        414
+      ],
+      "altitude": 317
+    },
+    {
+      "time": 11,
+      "position": [
+        148,
+        311
+      ],
+      "altitude": 300
+    },
+    {
+      "time": 16,
+      "position": [
+        478,
+        44
+      ],
+      "altitude": 325
+    },
+    {
+      "time": 20,
+      "position": [
+        280,
+        309
+      ],
+      "altitude": 239
+    },
+    {
+      "time": 23,
+      "position": [
+        188,
+        114
+      ],
+      "altitude": 397
+    },
+    {
+      "time": 24,
+      "position": [
+        92,
+        201
+      ],
+      "altitude": 376
+    },
+    {
+      "time": 27,
+      "position": [
+        260,
+        31
+      ],
+      "altitude": 397
+    },
+    {
+      "time": 33,
+      "position": [
+        427,
+        337
+      ],
+      "altitude": 327
+    },
+    {
+      "time": 36,
+      "position": [
+        2,
+        341
+      ],
+      "altitude": 398
+    },
+    {
+      "time": 47,
+      "position": [
+        230,
+        282
+      ],
+      "altitude": 214
+    },
+    {
+      "time": 51,
+      "position": [
+        345,
+        140
+      ],
+      "altitude": 205
+    },
+    {
+      "time": 54,
+      "position": [
+        484,
+        48
+      ],
+      "altitude": 390
+    },
+    {
+      "time": 56,
+      "position": [
+        236,
+        173
+      ],
+      "altitude": 331
+    }
+  ],
+  "drone77": [
+    {
+      "time": 0,
+      "position": [
+        428,
+        211
+      ],
+      "altitude": 227
+    },
+    {
+      "time": 9,
+      "position": [
+        154,
+        210
+      ],
+      "altitude": 300
+    },
+    {
+      "time": 13,
+      "position": [
+        469,
+        288
+      ],
+      "altitude": 245
+    },
+    {
+      "time": 14,
+      "position": [
+        419,
+        393
+      ],
+      "altitude": 236
+    },
+    {
+      "time": 23,
+      "position": [
+        464,
+        108
+      ],
+      "altitude": 230
+    },
+    {
+      "time": 25,
+      "position": [
+        40,
+        91
+      ],
+      "altitude": 273
+    },
+    {
+      "time": 32,
+      "position": [
+        385,
+        174
+      ],
+      "altitude": 262
+    },
+    {
+      "time": 33,
+      "position": [
+        204,
+        450
+      ],
+      "altitude": 294
+    },
+    {
+      "time": 34,
+      "position": [
+        389,
+        143
+      ],
+      "altitude": 341
+    },
+    {
+      "time": 35,
+      "position": [
+        341,
+        406
+      ],
+      "altitude": 282
+    },
+    {
+      "time": 36,
+      "position": [
+        237,
+        61
+      ],
+      "altitude": 313
+    },
+    {
+      "time": 55,
+      "position": [
+        205,
+        323
+      ],
+      "altitude": 386
+    },
+    {
+      "time": 56,
+      "position": [
+        273,
+        21
+      ],
+      "altitude": 355
+    },
+    {
+      "time": 57,
+      "position": [
+        461,
+        422
+      ],
+      "altitude": 275
+    }
+  ],
+  "drone78": [
+    {
+      "time": 0,
+      "position": [
+        87,
+        164
+      ],
+      "altitude": 386
+    },
+    {
+      "time": 15,
+      "position": [
+        144,
+        407
+      ],
+      "altitude": 338
+    },
+    {
+      "time": 31,
+      "position": [
+        137,
+        55
+      ],
+      "altitude": 328
+    },
+    {
+      "time": 33,
+      "position": [
+        85,
+        4
+      ],
+      "altitude": 285
+    },
+    {
+      "time": 38,
+      "position": [
+        163,
+        465
+      ],
+      "altitude": 292
+    },
+    {
+      "time": 46,
+      "position": [
+        281,
+        94
+      ],
+      "altitude": 210
+    },
+    {
+      "time": 47,
+      "position": [
+        4,
+        110
+      ],
+      "altitude": 263
+    },
+    {
+      "time": 52,
+      "position": [
+        297,
+        70
+      ],
+      "altitude": 296
+    },
+    {
+      "time": 59,
+      "position": [
+        253,
+        340
+      ],
+      "altitude": 375
+    }
+  ],
+  "drone79": [
+    {
+      "time": 0,
+      "position": [
+        258,
+        219
+      ],
+      "altitude": 243
+    },
+    {
+      "time": 18,
+      "position": [
+        285,
+        17
+      ],
+      "altitude": 235
+    },
+    {
+      "time": 31,
+      "position": [
+        132,
+        476
+      ],
+      "altitude": 319
+    },
+    {
+      "time": 45,
+      "position": [
+        220,
+        162
+      ],
+      "altitude": 228
+    },
+    {
+      "time": 48,
+      "position": [
+        214,
+        388
+      ],
+      "altitude": 200
+    }
+  ],
+  "drone80": [
+    {
+      "time": 0,
+      "position": [
+        47,
+        265
+      ],
+      "altitude": 287
+    },
+    {
+      "time": 13,
+      "position": [
+        393,
+        108
+      ],
+      "altitude": 366
+    },
+    {
+      "time": 34,
+      "position": [
+        58,
+        469
+      ],
+      "altitude": 288
+    },
+    {
+      "time": 44,
+      "position": [
+        432,
+        254
+      ],
+      "altitude": 372
+    },
+    {
+      "time": 55,
+      "position": [
+        340,
+        310
+      ],
+      "altitude": 290
+    },
+    {
+      "time": 56,
+      "position": [
+        264,
+        104
+      ],
+      "altitude": 387
+    }
+  ],
+  "drone81": [
+    {
+      "time": 0,
+      "position": [
+        315,
+        494
+      ],
+      "altitude": 228
+    },
+    {
+      "time": 6,
+      "position": [
+        479,
+        465
+      ],
+      "altitude": 244
+    },
+    {
+      "time": 35,
+      "position": [
+        60,
+        290
+      ],
+      "altitude": 236
+    },
+    {
+      "time": 37,
+      "position": [
+        496,
+        219
+      ],
+      "altitude": 276
+    },
+    {
+      "time": 42,
+      "position": [
+        337,
+        198
+      ],
+      "altitude": 230
+    },
+    {
+      "time": 57,
+      "position": [
+        239,
+        217
+      ],
+      "altitude": 205
+    }
+  ],
+  "drone82": [
+    {
+      "time": 0,
+      "position": [
+        283,
+        167
+      ],
+      "altitude": 314
+    },
+    {
+      "time": 7,
+      "position": [
+        149,
+        299
+      ],
+      "altitude": 229
+    },
+    {
+      "time": 31,
+      "position": [
+        134,
+        347
+      ],
+      "altitude": 247
+    },
+    {
+      "time": 42,
+      "position": [
+        15,
+        184
+      ],
+      "altitude": 361
+    },
+    {
+      "time": 43,
+      "position": [
+        413,
+        297
+      ],
+      "altitude": 253
+    },
+    {
+      "time": 52,
+      "position": [
+        474,
+        44
+      ],
+      "altitude": 382
+    },
+    {
+      "time": 54,
+      "position": [
+        234,
+        270
+      ],
+      "altitude": 201
+    },
+    {
+      "time": 59,
+      "position": [
+        395,
+        201
+      ],
+      "altitude": 347
+    },
+    {
+      "time": 60,
+      "position": [
+        239,
+        120
+      ],
+      "altitude": 214
+    }
+  ],
+  "drone83": [
+    {
+      "time": 0,
+      "position": [
+        236,
+        226
+      ],
+      "altitude": 286
+    },
+    {
+      "time": 12,
+      "position": [
+        422,
+        89
+      ],
+      "altitude": 348
+    },
+    {
+      "time": 19,
+      "position": [
+        91,
+        283
+      ],
+      "altitude": 370
+    },
+    {
+      "time": 33,
+      "position": [
+        401,
+        165
+      ],
+      "altitude": 208
+    },
+    {
+      "time": 47,
+      "position": [
+        257,
+        331
+      ],
+      "altitude": 207
+    },
+    {
+      "time": 49,
+      "position": [
+        333,
+        84
+      ],
+      "altitude": 333
+    },
+    {
+      "time": 52,
+      "position": [
+        407,
+        341
+      ],
+      "altitude": 356
+    }
+  ],
+  "drone84": [
+    {
+      "time": 0,
+      "position": [
+        435,
+        379
+      ],
+      "altitude": 365
+    },
+    {
+      "time": 13,
+      "position": [
+        325,
+        405
+      ],
+      "altitude": 379
+    },
+    {
+      "time": 24,
+      "position": [
+        39,
+        320
+      ],
+      "altitude": 221
+    },
+    {
+      "time": 28,
+      "position": [
+        478,
+        185
+      ],
+      "altitude": 376
+    },
+    {
+      "time": 36,
+      "position": [
+        51,
+        475
+      ],
+      "altitude": 346
+    },
+    {
+      "time": 37,
+      "position": [
+        115,
+        12
+      ],
+      "altitude": 351
+    },
+    {
+      "time": 39,
+      "position": [
+        173,
+        376
+      ],
+      "altitude": 253
+    },
+    {
+      "time": 41,
+      "position": [
+        223,
+        133
+      ],
+      "altitude": 359
+    },
+    {
+      "time": 47,
+      "position": [
+        171,
+        2
+      ],
+      "altitude": 363
+    },
+    {
+      "time": 48,
+      "position": [
+        315,
+        211
+      ],
+      "altitude": 272
+    },
+    {
+      "time": 49,
+      "position": [
+        31,
+        60
+      ],
+      "altitude": 382
+    },
+    {
+      "time": 51,
+      "position": [
+        460,
+        197
+      ],
+      "altitude": 324
+    },
+    {
+      "time": 58,
+      "position": [
+        354,
+        72
+      ],
+      "altitude": 303
+    },
+    {
+      "time": 59,
+      "position": [
+        111,
+        14
+      ],
+      "altitude": 294
+    }
+  ],
+  "drone85": [
+    {
+      "time": 0,
+      "position": [
+        403,
+        32
+      ],
+      "altitude": 269
+    },
+    {
+      "time": 15,
+      "position": [
+        99,
+        287
+      ],
+      "altitude": 317
+    },
+    {
+      "time": 16,
+      "position": [
+        104,
+        365
+      ],
+      "altitude": 274
+    },
+    {
+      "time": 19,
+      "position": [
+        299,
+        214
+      ],
+      "altitude": 307
+    },
+    {
+      "time": 20,
+      "position": [
+        55,
+        193
+      ],
+      "altitude": 368
+    },
+    {
+      "time": 30,
+      "position": [
+        297,
+        489
+      ],
+      "altitude": 332
+    },
+    {
+      "time": 32,
+      "position": [
+        14,
+        157
+      ],
+      "altitude": 349
+    },
+    {
+      "time": 35,
+      "position": [
+        362,
+        143
+      ],
+      "altitude": 301
+    },
+    {
+      "time": 36,
+      "position": [
+        169,
+        222
+      ],
+      "altitude": 275
+    },
+    {
+      "time": 45,
+      "position": [
+        338,
+        486
+      ],
+      "altitude": 254
+    },
+    {
+      "time": 46,
+      "position": [
+        159,
+        400
+      ],
+      "altitude": 354
+    },
+    {
+      "time": 49,
+      "position": [
+        449,
+        418
+      ],
+      "altitude": 343
+    },
+    {
+      "time": 50,
+      "position": [
+        305,
+        344
+      ],
+      "altitude": 218
+    }
+  ],
+  "drone86": [
+    {
+      "time": 0,
+      "position": [
+        333,
+        266
+      ],
+      "altitude": 218
+    },
+    {
+      "time": 6,
+      "position": [
+        481,
+        54
+      ],
+      "altitude": 383
+    },
+    {
+      "time": 9,
+      "position": [
+        125,
+        63
+      ],
+      "altitude": 388
+    },
+    {
+      "time": 12,
+      "position": [
+        222,
+        243
+      ],
+      "altitude": 263
+    },
+    {
+      "time": 19,
+      "position": [
+        420,
+        74
+      ],
+      "altitude": 368
+    },
+    {
+      "time": 26,
+      "position": [
+        32,
+        214
+      ],
+      "altitude": 387
+    },
+    {
+      "time": 34,
+      "position": [
+        21,
+        307
+      ],
+      "altitude": 276
+    },
+    {
+      "time": 36,
+      "position": [
+        297,
+        83
+      ],
+      "altitude": 203
+    },
+    {
+      "time": 37,
+      "position": [
+        82,
+        126
+      ],
+      "altitude": 293
+    },
+    {
+      "time": 38,
+      "position": [
+        123,
+        210
+      ],
+      "altitude": 256
+    },
+    {
+      "time": 50,
+      "position": [
+        498,
+        310
+      ],
+      "altitude": 202
+    }
+  ],
+  "drone87": [
+    {
+      "time": 0,
+      "position": [
+        466,
+        35
+      ],
+      "altitude": 307
+    },
+    {
+      "time": 6,
+      "position": [
+        302,
+        52
+      ],
+      "altitude": 381
+    },
+    {
+      "time": 7,
+      "position": [
+        127,
+        78
+      ],
+      "altitude": 391
+    },
+    {
+      "time": 9,
+      "position": [
+        488,
+        97
+      ],
+      "altitude": 251
+    },
+    {
+      "time": 12,
+      "position": [
+        414,
+        109
+      ],
+      "altitude": 301
+    },
+    {
+      "time": 14,
+      "position": [
+        7,
+        417
+      ],
+      "altitude": 320
+    },
+    {
+      "time": 30,
+      "position": [
+        334,
+        433
+      ],
+      "altitude": 349
+    },
+    {
+      "time": 36,
+      "position": [
+        434,
+        418
+      ],
+      "altitude": 391
+    },
+    {
+      "time": 45,
+      "position": [
+        440,
+        4
+      ],
+      "altitude": 395
+    },
+    {
+      "time": 50,
+      "position": [
+        135,
+        262
+      ],
+      "altitude": 241
+    },
+    {
+      "time": 56,
+      "position": [
+        205,
+        324
+      ],
+      "altitude": 233
+    },
+    {
+      "time": 57,
+      "position": [
+        341,
+        469
+      ],
+      "altitude": 362
+    },
+    {
+      "time": 58,
+      "position": [
+        209,
+        295
+      ],
+      "altitude": 298
+    },
+    {
+      "time": 60,
+      "position": [
+        115,
+        446
+      ],
+      "altitude": 374
+    }
+  ],
+  "drone88": [
+    {
+      "time": 0,
+      "position": [
+        484,
+        294
+      ],
+      "altitude": 361
+    },
+    {
+      "time": 5,
+      "position": [
+        368,
+        10
+      ],
+      "altitude": 339
+    },
+    {
+      "time": 11,
+      "position": [
+        361,
+        331
+      ],
+      "altitude": 391
+    },
+    {
+      "time": 20,
+      "position": [
+        120,
+        274
+      ],
+      "altitude": 263
+    },
+    {
+      "time": 24,
+      "position": [
+        130,
+        418
+      ],
+      "altitude": 284
+    },
+    {
+      "time": 31,
+      "position": [
+        284,
+        157
+      ],
+      "altitude": 273
+    },
+    {
+      "time": 36,
+      "position": [
+        260,
+        418
+      ],
+      "altitude": 226
+    },
+    {
+      "time": 46,
+      "position": [
+        7,
+        8
+      ],
+      "altitude": 287
+    },
+    {
+      "time": 49,
+      "position": [
+        491,
+        79
+      ],
+      "altitude": 342
+    },
+    {
+      "time": 59,
+      "position": [
+        409,
+        456
+      ],
+      "altitude": 398
+    }
+  ],
+  "drone89": [
+    {
+      "time": 0,
+      "position": [
+        418,
+        168
+      ],
+      "altitude": 391
+    },
+    {
+      "time": 17,
+      "position": [
+        299,
+        456
+      ],
+      "altitude": 203
+    },
+    {
+      "time": 21,
+      "position": [
+        15,
+        157
+      ],
+      "altitude": 212
+    },
+    {
+      "time": 25,
+      "position": [
+        99,
+        112
+      ],
+      "altitude": 224
+    },
+    {
+      "time": 26,
+      "position": [
+        218,
+        96
+      ],
+      "altitude": 286
+    },
+    {
+      "time": 27,
+      "position": [
+        199,
+        323
+      ],
+      "altitude": 302
+    },
+    {
+      "time": 35,
+      "position": [
+        226,
+        338
+      ],
+      "altitude": 220
+    },
+    {
+      "time": 39,
+      "position": [
+        89,
+        217
+      ],
+      "altitude": 339
+    },
+    {
+      "time": 43,
+      "position": [
+        320,
+        293
+      ],
+      "altitude": 372
+    },
+    {
+      "time": 48,
+      "position": [
+        258,
+        155
+      ],
+      "altitude": 304
+    },
+    {
+      "time": 57,
+      "position": [
+        163,
+        350
+      ],
+      "altitude": 362
+    }
+  ],
+  "drone90": [
+    {
+      "time": 0,
+      "position": [
+        124,
+        497
+      ],
+      "altitude": 230
+    },
+    {
+      "time": 6,
+      "position": [
+        107,
+        65
+      ],
+      "altitude": 383
+    },
+    {
+      "time": 12,
+      "position": [
+        106,
+        322
+      ],
+      "altitude": 238
+    },
+    {
+      "time": 20,
+      "position": [
+        301,
+        374
+      ],
+      "altitude": 270
+    },
+    {
+      "time": 21,
+      "position": [
+        1,
+        443
+      ],
+      "altitude": 280
+    },
+    {
+      "time": 24,
+      "position": [
+        474,
+        402
+      ],
+      "altitude": 204
+    },
+    {
+      "time": 27,
+      "position": [
+        155,
+        285
+      ],
+      "altitude": 232
+    },
+    {
+      "time": 37,
+      "position": [
+        87,
+        310
+      ],
+      "altitude": 336
+    },
+    {
+      "time": 41,
+      "position": [
+        103,
+        333
+      ],
+      "altitude": 235
+    },
+    {
+      "time": 42,
+      "position": [
+        286,
+        330
+      ],
+      "altitude": 203
+    },
+    {
+      "time": 44,
+      "position": [
+        10,
+        242
+      ],
+      "altitude": 367
+    },
+    {
+      "time": 48,
+      "position": [
+        415,
+        443
+      ],
+      "altitude": 301
+    },
+    {
+      "time": 49,
+      "position": [
+        200,
+        388
+      ],
+      "altitude": 254
+    },
+    {
+      "time": 50,
+      "position": [
+        0,
+        465
+      ],
+      "altitude": 237
+    }
+  ],
+  "drone91": [
+    {
+      "time": 0,
+      "position": [
+        210,
+        441
+      ],
+      "altitude": 341
+    },
+    {
+      "time": 9,
+      "position": [
+        324,
+        244
+      ],
+      "altitude": 386
+    },
+    {
+      "time": 12,
+      "position": [
+        84,
+        93
+      ],
+      "altitude": 319
+    },
+    {
+      "time": 18,
+      "position": [
+        219,
+        428
+      ],
+      "altitude": 296
+    },
+    {
+      "time": 31,
+      "position": [
+        397,
+        171
+      ],
+      "altitude": 390
+    },
+    {
+      "time": 35,
+      "position": [
+        102,
+        3
+      ],
+      "altitude": 278
+    },
+    {
+      "time": 39,
+      "position": [
+        423,
+        46
+      ],
+      "altitude": 371
+    },
+    {
+      "time": 40,
+      "position": [
+        240,
+        98
+      ],
+      "altitude": 299
+    },
+    {
+      "time": 46,
+      "position": [
+        180,
+        274
+      ],
+      "altitude": 367
+    },
+    {
+      "time": 53,
+      "position": [
+        365,
+        70
+      ],
+      "altitude": 334
+    },
+    {
+      "time": 55,
+      "position": [
+        310,
+        288
+      ],
+      "altitude": 294
+    }
+  ],
+  "drone92": [
+    {
+      "time": 0,
+      "position": [
+        343,
+        470
+      ],
+      "altitude": 318
+    },
+    {
+      "time": 24,
+      "position": [
+        427,
+        355
+      ],
+      "altitude": 279
+    },
+    {
+      "time": 28,
+      "position": [
+        464,
+        321
+      ],
+      "altitude": 300
+    },
+    {
+      "time": 36,
+      "position": [
+        237,
+        174
+      ],
+      "altitude": 212
+    },
+    {
+      "time": 38,
+      "position": [
+        317,
+        21
+      ],
+      "altitude": 288
+    },
+    {
+      "time": 40,
+      "position": [
+        185,
+        328
+      ],
+      "altitude": 271
+    },
+    {
+      "time": 46,
+      "position": [
+        337,
+        314
+      ],
+      "altitude": 376
+    },
+    {
+      "time": 47,
+      "position": [
+        50,
+        244
+      ],
+      "altitude": 390
+    },
+    {
+      "time": 50,
+      "position": [
+        176,
+        367
+      ],
+      "altitude": 328
+    },
+    {
+      "time": 53,
+      "position": [
+        371,
+        421
+      ],
+      "altitude": 264
+    },
+    {
+      "time": 54,
+      "position": [
+        212,
+        32
+      ],
+      "altitude": 245
+    },
+    {
+      "time": 57,
+      "position": [
+        353,
+        220
+      ],
+      "altitude": 313
+    },
+    {
+      "time": 58,
+      "position": [
+        299,
+        224
+      ],
+      "altitude": 312
+    },
+    {
+      "time": 60,
+      "position": [
+        256,
+        172
+      ],
+      "altitude": 211
+    }
+  ],
+  "drone93": [
+    {
+      "time": 0,
+      "position": [
+        117,
+        38
+      ],
+      "altitude": 237
+    },
+    {
+      "time": 5,
+      "position": [
+        126,
+        167
+      ],
+      "altitude": 258
+    },
+    {
+      "time": 10,
+      "position": [
+        472,
+        102
+      ],
+      "altitude": 351
+    },
+    {
+      "time": 15,
+      "position": [
+        96,
+        456
+      ],
+      "altitude": 269
+    },
+    {
+      "time": 18,
+      "position": [
+        323,
+        248
+      ],
+      "altitude": 311
+    },
+    {
+      "time": 24,
+      "position": [
+        236,
+        2
+      ],
+      "altitude": 219
+    },
+    {
+      "time": 25,
+      "position": [
+        91,
+        394
+      ],
+      "altitude": 243
+    },
+    {
+      "time": 26,
+      "position": [
+        232,
+        57
+      ],
+      "altitude": 241
+    },
+    {
+      "time": 35,
+      "position": [
+        255,
+        343
+      ],
+      "altitude": 294
+    },
+    {
+      "time": 40,
+      "position": [
+        30,
+        279
+      ],
+      "altitude": 365
+    },
+    {
+      "time": 44,
+      "position": [
+        240,
+        52
+      ],
+      "altitude": 330
+    },
+    {
+      "time": 48,
+      "position": [
+        465,
+        61
+      ],
+      "altitude": 284
+    },
+    {
+      "time": 51,
+      "position": [
+        322,
+        415
+      ],
+      "altitude": 347
+    }
+  ],
+  "drone94": [
+    {
+      "time": 0,
+      "position": [
+        157,
+        258
+      ],
+      "altitude": 303
+    },
+    {
+      "time": 18,
+      "position": [
+        295,
+        304
+      ],
+      "altitude": 394
+    },
+    {
+      "time": 21,
+      "position": [
+        18,
+        355
+      ],
+      "altitude": 221
+    },
+    {
+      "time": 33,
+      "position": [
+        329,
+        278
+      ],
+      "altitude": 206
+    },
+    {
+      "time": 39,
+      "position": [
+        144,
+        209
+      ],
+      "altitude": 296
+    },
+    {
+      "time": 48,
+      "position": [
+        420,
+        71
+      ],
+      "altitude": 273
+    }
+  ],
+  "drone95": [
+    {
+      "time": 0,
+      "position": [
+        44,
+        328
+      ],
+      "altitude": 370
+    },
+    {
+      "time": 5,
+      "position": [
+        44,
+        141
+      ],
+      "altitude": 351
+    },
+    {
+      "time": 15,
+      "position": [
+        254,
+        498
+      ],
+      "altitude": 263
+    },
+    {
+      "time": 28,
+      "position": [
+        408,
+        401
+      ],
+      "altitude": 348
+    },
+    {
+      "time": 39,
+      "position": [
+        286,
+        387
+      ],
+      "altitude": 222
+    },
+    {
+      "time": 44,
+      "position": [
+        209,
+        385
+      ],
+      "altitude": 274
+    },
+    {
+      "time": 51,
+      "position": [
+        300,
+        53
+      ],
+      "altitude": 222
+    },
+    {
+      "time": 54,
+      "position": [
+        433,
+        44
+      ],
+      "altitude": 223
+    }
+  ],
+  "drone96": [
+    {
+      "time": 0,
+      "position": [
+        40,
+        73
+      ],
+      "altitude": 309
+    },
+    {
+      "time": 15,
+      "position": [
+        235,
+        351
+      ],
+      "altitude": 273
+    },
+    {
+      "time": 17,
+      "position": [
+        135,
+        411
+      ],
+      "altitude": 267
+    },
+    {
+      "time": 18,
+      "position": [
+        232,
+        109
+      ],
+      "altitude": 308
+    },
+    {
+      "time": 27,
+      "position": [
+        167,
+        336
+      ],
+      "altitude": 217
+    },
+    {
+      "time": 35,
+      "position": [
+        106,
+        281
+      ],
+      "altitude": 357
+    },
+    {
+      "time": 45,
+      "position": [
+        98,
+        195
+      ],
+      "altitude": 294
+    },
+    {
+      "time": 55,
+      "position": [
+        428,
+        163
+      ],
+      "altitude": 359
+    },
+    {
+      "time": 57,
+      "position": [
+        500,
+        405
+      ],
+      "altitude": 231
+    }
+  ],
+  "drone97": [
+    {
+      "time": 0,
+      "position": [
+        440,
+        494
+      ],
+      "altitude": 219
+    },
+    {
+      "time": 33,
+      "position": [
+        394,
+        108
+      ],
+      "altitude": 396
+    },
+    {
+      "time": 52,
+      "position": [
+        448,
+        408
+      ],
+      "altitude": 275
+    },
+    {
+      "time": 55,
+      "position": [
+        33,
+        143
+      ],
+      "altitude": 384
+    }
+  ],
+  "drone98": [
+    {
+      "time": 0,
+      "position": [
+        427,
+        193
+      ],
+      "altitude": 207
+    },
+    {
+      "time": 20,
+      "position": [
+        492,
+        356
+      ],
+      "altitude": 255
+    },
+    {
+      "time": 26,
+      "position": [
+        68,
+        170
+      ],
+      "altitude": 363
+    },
+    {
+      "time": 48,
+      "position": [
+        454,
+        481
+      ],
+      "altitude": 273
+    }
+  ],
+  "drone99": [
+    {
+      "time": 0,
+      "position": [
+        456,
+        166
+      ],
+      "altitude": 326
+    },
+    {
+      "time": 11,
+      "position": [
+        483,
+        374
+      ],
+      "altitude": 294
+    },
+    {
+      "time": 25,
+      "position": [
+        357,
+        384
+      ],
+      "altitude": 224
+    },
+    {
+      "time": 26,
+      "position": [
+        411,
+        379
+      ],
+      "altitude": 263
+    },
+    {
+      "time": 27,
+      "position": [
+        243,
+        280
+      ],
+      "altitude": 333
+    },
+    {
+      "time": 33,
+      "position": [
+        40,
+        440
+      ],
+      "altitude": 208
+    },
+    {
+      "time": 36,
+      "position": [
+        463,
+        374
+      ],
+      "altitude": 359
+    },
+    {
+      "time": 37,
+      "position": [
+        292,
+        118
+      ],
+      "altitude": 294
+    },
+    {
+      "time": 46,
+      "position": [
+        460,
+        253
+      ],
+      "altitude": 210
+    },
+    {
+      "time": 53,
+      "position": [
+        12,
+        378
+      ],
+      "altitude": 307
+    }
+  ],
+  "drone100": [
+    {
+      "time": 0,
+      "position": [
+        284,
+        203
+      ],
+      "altitude": 336
+    },
+    {
+      "time": 31,
+      "position": [
+        369,
+        363
+      ],
+      "altitude": 288
+    },
+    {
+      "time": 43,
+      "position": [
+        423,
+        57
+      ],
+      "altitude": 277
+    },
+    {
+      "time": 49,
+      "position": [
+        241,
+        239
+      ],
+      "altitude": 322
+    }
+  ]
+}
